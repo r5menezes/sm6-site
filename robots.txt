@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sm6.pnm.com.br/sitemap.xml
+Sitemap: https://sm6g.com.br/sitemap.xml
