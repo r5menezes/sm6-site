@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>SM6 · Planejamento e Gestão</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SM6 Planejamento e Gestão — planejamento financeiro, FP&amp;A e tesouraria para CEOs, CFOs e empresários. São Paulo.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sm6.pnm.com.br/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="SM6 · Planejamento e Gestão">
+  <meta property="og:description" content="Planejamento financeiro, FP&amp;A e tesouraria para CEOs, CFOs e empresários. São Paulo.">
+  <meta property="og:url" content="https://sm6.pnm.com.br/">
+  <meta property="og:site_name" content="SM6 Planejamento e Gestão">
+  <meta property="og:image" content="https://sm6.pnm.com.br/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SM6 · Planejamento e Gestão">
+  <meta name="twitter:description" content="Planejamento financeiro, FP&amp;A e tesouraria para CEOs, CFOs e empresários. São Paulo.">
+  <meta name="twitter:image" content="https://sm6.pnm.com.br/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 110'%3E%3Ctext x='6' y='78' font-family='Georgia,serif' font-size='80' font-weight='400' fill='%23A24E2E'%3E6%3C/text%3E%3Cg transform='rotate(180 38 46)'%3E%3Ctext x='14' y='60' font-family='Georgia,serif' font-size='80' font-weight='400' fill='%235A2A2E'%3E6%3C/text%3E%3C/g%3E%3C/svg%3E">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "SM6 Planejamento e Gestão",
+    "description": "Planejamento financeiro, FP&A e tesouraria para CEOs, CFOs e empresários.",
+    "url": "https://sm6.pnm.com.br",
+    "telephone": "+5511945427919",
+    "email": "r5menezes@live.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "areaServed": "BR",
+    "serviceType": ["Planejamento Financeiro", "FP&A", "Tesouraria", "Gestão de Fluxo de Caixa", "Suporte Executivo"],
+    "founder": {
+      "@type": "Person",
+      "name": "R. Menezes"
+    },
+    "sameAs": []
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Fraunces:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --paper:#FBFAF6; --ink:#161513; --terra:#A24E2E; --burgundy:#5A2A2E;
+      --sand:#E8E2D5; --rule:#D9D2C0; --muted:#7a736a; --soft:#3a352e;
+      --maxw:1180px;
+    }
+    [data-theme="dark"]{
+      --paper:#1a1917; --ink:#f0ede8; --terra:#d68a5e; --burgundy:#c49a8a;
+      --sand:#2a2824; --rule:#3a3730; --muted:#9a948a; --soft:#c0b8aa;
+    }
+    @media(prefers-color-scheme:dark){
+      :root:not([data-theme="light"]){
+        --paper:#1a1917; --ink:#f0ede8; --terra:#d68a5e; --burgundy:#c49a8a;
+        --sand:#2a2824; --rule:#3a3730; --muted:#9a948a; --soft:#c0b8aa;
+      }
+    }
+    *{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{
+      margin:0; background:var(--paper); color:var(--ink);
+      font-family:'Inter',sans-serif; font-weight:400;
+      -webkit-font-smoothing:antialiased; line-height:1.6;
+    }
+    a{color:inherit; text-decoration:none;}
+    .wrap{max-width:var(--maxw); margin:0 auto; padding:0 40px;}
+    .eyebrow{font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--terra); font-weight:600;}
+    .eyebrow.muted{color:var(--muted);}
+
+    .lockup{
+      font-family:'Instrument Serif',serif; font-style:italic; font-weight:400;
+      line-height:.95; letter-spacing:-.04em; color:var(--ink);
+      display:inline-block; white-space:nowrap;
+    }
+    .lockup .mk{vertical-align:super; margin-left:.04em;}
+    .lockup.lite{color:var(--paper);}
+
+    header.nav{
+      position:sticky; top:0; z-index:50;
+      background:rgba(251,250,246,.86); backdrop-filter:blur(10px);
+      border-bottom:1px solid var(--rule);
+    }
+    [data-theme="dark"] header.nav, :root:not([data-theme="light"]):not([data-theme="dark"]) header.nav{
+      background:rgba(26,25,23,.86);
+    }
+    @media(prefers-color-scheme:dark){
+      :root:not([data-theme="light"]) header.nav{background:rgba(26,25,23,.86);}
+    }
+    .nav .wrap{display:flex; align-items:center; justify-content:space-between; height:74px;}
+    .nav .links{display:flex; gap:34px; align-items:center;}
+    .nav .links a{font-size:13.5px; color:var(--soft); letter-spacing:.01em; transition:color .2s;}
+    .nav .links a:hover{color:var(--terra);}
+    .nav .cta{
+      font-size:13px; font-weight:600; padding:10px 22px; border-radius:999px;
+      background:var(--terra); color:#fff; transition:all .2s;
+      letter-spacing:.02em;
+    }
+    .nav .cta:hover{background:var(--burgundy);}
+    .nav .burger{display:none;}
+
+    /* ---------- Theme Toggle ---------- */
+    .theme-toggle{
+      background:none; border:1px solid var(--rule); border-radius:999px;
+      width:36px; height:36px; display:flex; align-items:center; justify-content:center;
+      cursor:pointer; transition:all .2s; color:var(--soft); font-size:16px;
+      padding:0; flex-shrink:0;
+    }
+    .theme-toggle:hover{border-color:var(--terra); color:var(--terra);}
+
+    .hero{padding:108px 0 96px; position:relative; overflow:hidden;}
+    .hero .wrap{position:relative;}
+    .hero-eyebrow{margin-bottom:26px;}
+    .hero h1{
+      font-family:'Instrument Serif',serif; font-style:italic; font-weight:400;
+      font-size:clamp(40px, 6.4vw, 78px); line-height:1.02; letter-spacing:-.025em;
+      margin:0; max-width:14ch; color:var(--ink);
+    }
+    .hero h1 .accent{color:var(--burgundy);}
+    .hero .sub{
+      font-size:clamp(15px,1.5vw,18px); line-height:1.6; color:var(--soft);
+      max-width:52ch; margin:28px 0 0;
+    }
+    .hero .actions{display:flex; gap:14px; margin-top:40px; flex-wrap:wrap;}
+    .btn{font-size:14px; font-weight:500; padding:14px 26px; border-radius:999px; transition:all .2s; cursor:pointer; border:1px solid transparent; display:inline-flex; align-items:center; gap:9px;}
+    .btn-primary{background:var(--ink); color:var(--paper);}
+    .btn-primary:hover{background:var(--burgundy);}
+    .btn-ghost{border-color:var(--rule); color:var(--ink); background:transparent;}
+    .btn-ghost:hover{border-color:var(--ink);}
+    .hero-mark{
+      position:absolute; right:-40px; top:50%; transform:translateY(-50%);
+      opacity:.5; pointer-events:none;
+    }
+
+    section{padding:96px 0; border-top:1px solid var(--rule);}
+    .sec-head{margin-bottom:54px; max-width:62ch;}
+    .sec-head h2{
+      font-family:'Fraunces',serif; font-weight:500; font-size:clamp(28px,3.4vw,40px);
+      line-height:1.12; letter-spacing:-.015em; margin:14px 0 0; color:var(--ink);
+    }
+    .sec-head p{font-size:15.5px; color:var(--soft); margin:16px 0 0; max-width:54ch;}
+
+    .sobre{display:grid; grid-template-columns:1.1fr .9fr; gap:64px; align-items:start;}
+    .sobre .lead{
+      font-family:'Instrument Serif',serif; font-style:italic; font-weight:400;
+      font-size:clamp(22px,2.5vw,30px); line-height:1.32; letter-spacing:-.015em;
+      color:var(--ink); margin:0;
+    }
+    .sobre .body p{font-size:15px; line-height:1.7; color:var(--soft); margin:0 0 16px;}
+    .sobre .body p:last-child{margin-bottom:0;}
+    .sobre-quote{
+      border-left:2px solid var(--terra); padding-left:20px; margin-top:30px;
+      font-family:'Instrument Serif',serif; font-style:italic; font-size:19px; color:var(--ink); line-height:1.4;
+    }
+
+    .pillars{display:grid; grid-template-columns:repeat(2,1fr); gap:2px; background:var(--rule); border:1px solid var(--rule);}
+    .pillar{background:var(--paper); padding:40px 38px;}
+    .pillar .n{font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--terra); letter-spacing:.1em;}
+    .pillar h3{font-family:'Instrument Serif',serif; font-style:italic; font-weight:400; font-size:25px; line-height:1.2; letter-spacing:-.01em; margin:14px 0 10px;}
+    .pillar p{font-size:14px; line-height:1.6; color:var(--soft); margin:0;}
+
+    .services{display:grid; grid-template-columns:repeat(2,1fr); gap:0 56px;}
+    .service{padding:30px 0; border-top:1px solid var(--rule); display:grid; grid-template-columns:48px 1fr; gap:20px; align-items:baseline;}
+    .service .idx{font-family:'JetBrains Mono',monospace; font-size:13px; color:var(--terra);}
+    .service h3{font-family:'Fraunces',serif; font-weight:500; font-size:21px; letter-spacing:-.01em; margin:0 0 7px; color:var(--ink);}
+    .service p{font-size:14px; line-height:1.6; color:var(--soft); margin:0;}
+
+    .exp{background:var(--ink); color:var(--paper); border-top:none;}
+    .exp .sec-head h2{color:var(--paper);}
+    .exp .sec-head p{color:var(--soft);}
+    .exp .eyebrow{color:var(--terra);}
+    .exp-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:48px;}
+    .exp-stat .big{font-family:'Fraunces',serif; font-weight:500; font-size:clamp(36px,5vw,56px); line-height:1; letter-spacing:-.02em; color:var(--paper);}
+    .exp-stat .lbl{font-size:13.5px; color:var(--soft); margin-top:12px; line-height:1.5;}
+    .exp-logos{margin-top:60px; padding-top:40px; border-top:1px solid var(--rule);}
+    .exp-logos .k{font-size:10px; letter-spacing:.22em; text-transform:uppercase; color:var(--muted); margin-bottom:22px;}
+    .exp-logos .row{display:flex; flex-wrap:wrap; gap:14px 38px; align-items:center;}
+    .exp-logos .row span{font-family:'Fraunces',serif; font-size:21px; color:var(--soft); letter-spacing:.01em;}
+
+    .contato{display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:end;}
+    .contato h2{font-family:'Instrument Serif',serif; font-style:italic; font-weight:400; font-size:clamp(30px,4.4vw,52px); line-height:1.08; letter-spacing:-.02em; margin:18px 0 0;}
+    .contato .info{display:flex; flex-direction:column; gap:18px;}
+    .contato .info .item .k{font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); margin-bottom:5px;}
+    .contato .info .item .v{font-size:16px; color:var(--ink);}
+    .contato .info .item .v.mono{font-family:'JetBrains Mono',monospace; font-size:14.5px; letter-spacing:.01em;}
+    .contato .info a.v:hover{color:var(--terra);}
+
+    /* ---------- Contact Form ---------- */
+    .contact-form{display:flex; flex-direction:column; gap:16px; margin-top:24px;}
+    .contact-form label{font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); font-weight:600;}
+    .contact-form input,
+    .contact-form textarea{
+      font-family:'Inter',sans-serif; font-size:15px; color:var(--ink);
+      background:var(--paper); border:1px solid var(--rule); border-radius:8px;
+      padding:14px 16px; outline:none; transition:border-color .2s;
+    }
+    .contact-form input:focus,
+    .contact-form textarea:focus{border-color:var(--terra);}
+    .contact-form textarea{resize:vertical; min-height:120px;}
+    .contact-form .btn-primary{align-self:flex-start; border:none;}
+
+    footer.foot{padding:40px 0; border-top:1px solid var(--rule);}
+    footer.foot .wrap{display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap;}
+    footer.foot .legal{font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--muted); letter-spacing:.04em; line-height:1.6;}
+
+    @media (max-width:860px){
+      .wrap{padding:0 24px;}
+      .nav .links{display:none;}
+      .nav .links.open{display:flex; position:absolute; top:74px; left:0; right:0; flex-direction:column; background:var(--paper); border-bottom:1px solid var(--rule); padding:18px 24px; gap:18px;}
+      .nav .burger{display:flex; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:8px;}
+      .nav .burger span{width:22px; height:1.6px; background:var(--ink); display:block;}
+      .sobre{grid-template-columns:1fr; gap:36px;}
+      .pillars{grid-template-columns:1fr;}
+      .services{grid-template-columns:1fr; gap:0;}
+      .exp-grid{grid-template-columns:1fr; gap:32px;}
+      .contato{grid-template-columns:1fr; gap:36px; align-items:start;}
+      .hero-mark{display:none;}
+      section{padding:68px 0;}
+      .hero{padding:72px 0 64px;}
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== NAV ===================== -->
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="lockup" style="font-size:30px;" aria-label="SM6">sm<svg class="mk" width="13" height="24" viewBox="0 0 60 110" fill="none"><text x="6" y="78" font-family="'Cormorant Garamond',serif" font-size="80" font-weight="400" fill="#A24E2E">6</text><g transform="rotate(180 38 46)"><text x="14" y="60" font-family="'Cormorant Garamond',serif" font-size="80" font-weight="400" fill="#5A2A2E">6</text></g></svg></a>
+    <nav class="links" id="navlinks">
+      <a href="#sobre">Sobre</a>
+      <a href="#atuamos">Como atuamos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="en/" style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);">EN</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-sun"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-moon" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-auto" style="display:none"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </button>
+      <a href="#contato" class="cta">Conversar</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<a id="top"></a>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" style="border-top:none;">
+  <div class="wrap">
+    <div class="hero-eyebrow eyebrow">Planejamento · Gestão</div>
+    <h1>Estrutura financeira para empresas que querem crescer com <span class="accent">clareza</span>.</h1>
+    <p class="sub">Planejamento financeiro, FP&amp;A e tesouraria para CEOs, CFOs e empresários. Trabalho próximo da operação, em regime de confiança, com a paciência de quem mede o resultado em anos.</p>
+    <div class="actions">
+      <a href="#contato" class="btn btn-primary">Conversar sobre sua empresa →</a>
+      <a href="#atuamos" class="btn btn-ghost">Como atuamos</a>
+    </div>
+  </div>
+  <div class="hero-mark" aria-hidden="true">
+    <svg width="340" height="500" viewBox="0 0 60 110" fill="none">
+      <text x="6" y="78" font-family="'Cormorant Garamond',serif" font-size="80" font-weight="400" fill="#A24E2E">6</text>
+      <g transform="rotate(180 38 46)"><text x="14" y="60" font-family="'Cormorant Garamond',serif" font-size="80" font-weight="400" fill="#5A2A2E">6</text></g>
+    </svg>
+  </div>
+</section>
+
+<!-- ===================== SOBRE ===================== -->
+<section id="sobre">
+  <div class="wrap">
+    <div class="sec-head" style="margin-bottom:42px;">
+      <div class="eyebrow muted">Sobre a SM6</div>
+    </div>
+    <div class="sobre">
+      <p class="lead">A SM6 atende quem decide com a disciplina de quem entende que decisão executiva exige informação confiável.</p>
+      <div class="body">
+        <p>Atuamos próximos da operação, em regime de confiança, traduzindo números em direção. Planejamento, análise e tesouraria a serviço de quem precisa enxergar à frente — não apenas reportar o que já passou.</p>
+        <p>O "6" na marca vem da família — o núcleo que sustenta o trabalho. Por isso o símbolo: dois "6" espelhados, base e continuidade.</p>
+        <div class="sobre-quote">"Cada número conta uma história."</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== COMO ATUAMOS ===================== -->
+<section id="atuamos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Como atuamos</div>
+      <h2>Quatro princípios que guiam cada entrega.</h2>
+    </div>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="n">01</div>
+        <h3>Discrição como método.</h3>
+        <p>O bom conselho financeiro não precisa de holofote. Trabalho silencioso, leitura de contexto, presença próxima.</p>
+      </div>
+      <div class="pillar">
+        <div class="n">02</div>
+        <h3>Previsibilidade como entrega.</h3>
+        <p>Budget, forecast e caixa que sustentam decisão. O cliente sabe o que esperar — semana, mês, ano.</p>
+      </div>
+      <div class="pillar">
+        <div class="n">03</div>
+        <h3>Análise como instinto.</h3>
+        <p>Cada número conta uma história. FP&amp;A, KPIs, BI — não para reportar, para direcionar.</p>
+      </div>
+      <div class="pillar">
+        <div class="n">04</div>
+        <h3>Relacionamento como horizonte.</h3>
+        <p>Clientes de longo prazo. Permanência é o KPI que mais importa para nós.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVIÇOS ===================== -->
+<section id="servicos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Serviços</div>
+      <h2>O que fazemos.</h2>
+      <p>Um escopo construído em torno da decisão financeira — do planejamento ao acompanhamento.</p>
+    </div>
+    <div class="services">
+      <div class="service">
+        <div class="idx">01</div>
+        <div>
+          <h3>Planejamento financeiro &amp; orçamentário</h3>
+          <p>Construção e revisão de budget, forecast e cenários para sustentar a estratégia.</p>
+        </div>
+      </div>
+      <div class="service">
+        <div class="idx">02</div>
+        <div>
+          <h3>FP&amp;A</h3>
+          <p>Indicadores, KPIs, BI e leitura analítica para a tomada de decisão executiva.</p>
+        </div>
+      </div>
+      <div class="service">
+        <div class="idx">03</div>
+        <div>
+          <h3>Tesouraria &amp; fluxo de caixa</h3>
+          <p>Gestão de caixa, capital de giro e posição financeira com previsibilidade.</p>
+        </div>
+      </div>
+      <div class="service">
+        <div class="idx">04</div>
+        <div>
+          <h3>Suporte executivo</h3>
+          <p>Apoio à diretoria e ao conselho em decisões estratégicas — CFO as a service.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXPERIÊNCIA ===================== -->
+<section id="experiencia" class="exp">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Experiência</div>
+      <h2>Mais de 17 anos traduzindo números em decisão.</h2>
+    </div>
+    <div class="exp-grid">
+      <div class="exp-stat">
+        <div class="big">17+</div>
+        <div class="lbl">anos de atuação em planejamento financeiro e FP&amp;A.</div>
+      </div>
+      <div class="exp-stat">
+        <div class="big">FP&amp;A</div>
+        <div class="lbl">tesouraria, orçamento e inteligência financeira como especialidade.</div>
+      </div>
+      <div class="exp-stat">
+        <div class="big">MBA</div>
+        <div class="lbl">Saint Paul · Economia FAAP / UNINOVE.</div>
+      </div>
+    </div>
+    <div class="exp-logos">
+      <div class="k">Trajetória</div>
+      <div class="row">
+        <span>Editora Globo</span>
+        <span>ELLE Brasil</span>
+        <span>Saint Paul</span>
+        <span>GarantiaBR</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTATO ===================== -->
+<section id="contato">
+  <div class="wrap">
+    <div class="contato">
+      <div>
+        <div class="eyebrow">Contato</div>
+        <h2>Vamos conversar sobre o momento financeiro da sua empresa.</h2>
+      </div>
+      <div class="info">
+        <div class="item">
+          <div class="k">E-mail</div>
+          <a class="v mono" href="mailto:r5menezes@live.com">r5menezes@live.com</a>
+        </div>
+        <div class="item">
+          <div class="k">Telefone</div>
+          <a class="v mono" href="tel:+5511945427919">+55 11 94542-7919</a>
+        </div>
+        <div class="item">
+          <div class="k">Onde estamos</div>
+          <div class="v">São Paulo · Brasil</div>
+        </div>
+        <form class="contact-form" action="https://formsubmit.co/r5menezes@live.com" method="POST">
+          <input type="hidden" name="_subject" value="Novo contato via site SM6">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://sm6.pnm.com.br/obrigado.html">
+          <div>
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" placeholder="Seu nome" required>
+          </div>
+          <div>
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+          </div>
+          <div>
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" placeholder="Como podemos ajudar?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Enviar mensagem →</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="foot">
+  <div class="wrap">
+    <a href="#top" class="lockup" style="font-size:26px;" aria-label="SM6">sm<svg class="mk" width="11" height="21" viewBox="0 0 60 110" fill="none"><text x="6" y="78" font-family="'Cormorant Garamond',serif" font-size="80" font-weight="400" fill="#A24E2E">6</text><g transform="rotate(180 38 46)"><text x="14" y="60" font-family="'Cormorant Garamond',serif" font-size="80" font-weight="400" fill="#5A2A2E">6</text></g></svg></a>
+    <div class="legal">SM6 PLANEJAMENTO E GESTÃO · SÃO PAULO · BRASIL · © 2026</div>
+  </div>
+</footer>
+
+<script>
+  var burger = document.getElementById('burger');
+  var links = document.getElementById('navlinks');
+  burger.addEventListener('click', function(){ links.classList.toggle('open'); });
+  links.addEventListener('click', function(e){ if(e.target.tagName==='A') links.classList.remove('open'); });
+
+  /* ---------- Theme Toggle ---------- */
+  (function(){
+    var toggle = document.getElementById('themeToggle');
+    var sun = toggle.querySelector('.icon-sun');
+    var moon = toggle.querySelector('.icon-moon');
+    var auto = toggle.querySelector('.icon-auto');
+    var html = document.documentElement;
+    var modes = ['light','dark','system'];
+    var idx = 0;
+
+    function apply(mode){
+      if(mode==='light'){
+        html.setAttribute('data-theme','light');
+        sun.style.display=''; moon.style.display='none'; auto.style.display='none';
+      }else if(mode==='dark'){
+        html.setAttribute('data-theme','dark');
+        sun.style.display='none'; moon.style.display=''; auto.style.display='none';
+      }else{
+        html.removeAttribute('data-theme');
+        sun.style.display='none'; moon.style.display='none'; auto.style.display='';
+      }
+    }
+
+    var saved = localStorage.getItem('sm6-theme') || 'system';
+    idx = modes.indexOf(saved);
+    if(idx===-1) idx=2;
+    apply(modes[idx]);
+
+    toggle.addEventListener('click', function(){
+      idx = (idx+1) % modes.length;
+      localStorage.setItem('sm6-theme', modes[idx]);
+      apply(modes[idx]);
+    });
+  })();
+</script>
+
+</body>
+</html>
