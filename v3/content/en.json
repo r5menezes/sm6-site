@@ -251,7 +251,7 @@
       },
       {
         "metric": "12 weeks",
-        "metric_label": "of cash visibility during the sale",
+        "metric_label": "of cash visibility during the process",
         "title": "Liquidity and due diligence in a transaction",
         "context": "Operation in a transaction process with no short‑term cash visibility and scattered documentation.",
         "action": "12-week rolling cash flow forecast, data room structuring and financial validation alongside advisors and buyers.",
@@ -259,8 +259,8 @@
         "preview": "cash"
       },
       {
-        "metric": "D+5",
-        "metric_label": "monthly close (down from D+15)",
+        "metric": "5 days",
+        "metric_label": "to close the books (down from 15)",
         "title": "Finance function reorganized, with a 5‑day close",
         "context": "Operation with no formalized finance processes, a manual close and no central expense control.",
         "action": "Finance function reorganized (budgeting, treasury, expense control), automated reconciliations and close, and supplier contract renegotiation.",

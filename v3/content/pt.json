@@ -255,7 +255,7 @@
       },
       {
         "metric": "12 semanas",
-        "metric_label": "de caixa visível durante a venda",
+        "metric_label": "de caixa visível durante o processo",
         "title": "Liquidez e due diligence em processo de transação",
         "context": "Operação em processo de transação, sem visibilidade de caixa no curto prazo e com documentação dispersa.",
         "action": "Fluxo de caixa rolante de 12 semanas, estruturação do data room e validação financeira junto a assessores e compradores.",
