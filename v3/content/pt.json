@@ -1,0 +1,513 @@
+{
+  "lang": "pt-BR",
+  "og_locale": "pt_BR",
+  "subtitle": "Planejamento e Gestão",
+  "meta": {
+    "title": "SM6 Planejamento e Gestão · FP&A, tesouraria e CFO interino em São Paulo",
+    "description": "Executivo de finanças corporativas para projetos e posições interinas: FP&A, tesouraria, automação de dados e suporte em M&A. Contratação via SM6 Planejamento e Gestão.",
+    "og_title": "SM6 Planejamento e Gestão",
+    "og_description": "Números confiáveis para as decisões que não podem esperar, do operacional ao conselho. FP&A, tesouraria, dados e M&A."
+  },
+  "ui": {
+    "skip": "Pular para o conteúdo",
+    "menu_open": "Abrir menu",
+    "nav_label": "Principal",
+    "nav": [
+      {
+        "href": "#quando",
+        "label": "Quando atuamos"
+      },
+      {
+        "href": "#servicos",
+        "label": "Serviços"
+      },
+      {
+        "href": "#como-funciona",
+        "label": "Como funciona"
+      },
+      {
+        "href": "#cases",
+        "label": "Cases"
+      },
+      {
+        "href": "#quem-conduz",
+        "label": "Quem conduz"
+      }
+    ],
+    "lang_label": "EN",
+    "lang_aria": "English version",
+    "cta": "Agendar uma conversa",
+    "home_aria": "SM6 Planejamento e Gestão — início",
+    "top_aria": "Voltar ao topo"
+  },
+  "hero": {
+    "eyebrow": "Finanças corporativas · São Paulo",
+    "h1": "Números confiáveis para as decisões que <em>não podem esperar</em>, do operacional ao conselho.",
+    "lead": "Planejamento, caixa e dados para CEOs, CFOs e conselhos. Projetos com escopo fechado ou liderança financeira interina, conduzidos por um executivo com mais de 15 anos em finanças corporativas.",
+    "cta_primary": "Agendar uma conversa",
+    "cta_secondary": "Ver como funciona",
+    "summary_title": "Em resumo",
+    "summary": [
+      {
+        "k": "Para quem",
+        "v": "Empresas em crescimento, reestruturação ou transação — da operação enxuta ao grupo com várias unidades."
+      },
+      {
+        "k": "O que entrega",
+        "v": "FP&A, tesouraria, automação de dados e suporte em M&A."
+      },
+      {
+        "k": "Como começa",
+        "v": "Uma conversa de 30 a 60 minutos, sem custo, e um diagnóstico com escopo definido."
+      },
+      {
+        "k": "Quem conduz",
+        "v": "Ricardo Menezes, pessoalmente, do início ao fim."
+      }
+    ],
+    "_nota_posicionamento": "Posicionamento revisto: o site apresenta o executivo (projetos e interim) e mantém o 'nós' institucional; a SM6 é a empresa que ele pretende estruturar. Textos anteriores — descrição: \"Consultoria boutique de finanças corporativas: FP&A, tesouraria, automação de dados e suporte em M&A. Atendimento direto do fundador para CEOs, CFOs e conselhos.\" · subtítulo: \"Planejamento, caixa e dados para CEOs, CFOs e conselhos — do diagnóstico à execução, com a atenção direta de um executivo com mais de 15 anos em finanças corporativas.\"",
+    "_nota": "Headline escolhida pelo dono em 08/12/2026. Anteriores: 'Números confiáveis para as decisões que não podem esperar.' · (v2) 'Inteligência financeira e governança para decidir com clareza.'"
+  },
+  "triggers": {
+    "num": "01",
+    "eyebrow": "Quando atuamos",
+    "title": "Seis situações em que costumamos ser chamados.",
+    "intro": "Se alguma delas soa familiar, vale uma conversa.",
+    "front_label": "Frente",
+    "items": [
+      {
+        "title": "O caixa surpreende todo mês.",
+        "text": "Saídas que ninguém previu e decisões tomadas olhando o saldo do dia.",
+        "front": "Tesouraria & liquidez"
+      },
+      {
+        "title": "O orçamento não sai da planilha.",
+        "text": "Versões que não batem, premissas esquecidas e um forecast em que a diretoria não confia.",
+        "front": "FP&A & performance"
+      },
+      {
+        "title": "O fechamento atrasa e os KPIs chegam velhos.",
+        "text": "Consolidação manual, retrabalho e números que chegam quando a decisão já passou.",
+        "front": "Automação & dados"
+      },
+      {
+        "title": "A margem não bate com o que a operação vê.",
+        "text": "Custos mal alocados escondem quais linhas dão lucro e quais consomem caixa.",
+        "front": "FP&A & performance"
+      },
+      {
+        "title": "Há uma venda, captação ou due diligence pela frente.",
+        "text": "Compradores e investidores vão testar cada número. Melhor que estejam prontos antes.",
+        "front": "Transações (M&A)"
+      },
+      {
+        "title": "A cadeira de CFO está vazia — ou sobrecarregada.",
+        "text": "Transição, crescimento acelerado ou um projeto que não cabe na rotina da equipe.",
+        "front": "Interim management"
+      }
+    ]
+  },
+  "services": {
+    "num": "02",
+    "eyebrow": "Serviços",
+    "title": "Quatro frentes, o mesmo rigor.",
+    "intro": "Cada projeto combina leitura de negócio com ferramentas de dados — Python, SQL e BI — para que a informação chegue rápida, reconciliada e auditável.",
+    "cols": [
+      "Frente",
+      "O que fazemos",
+      "Entregáveis típicos"
+    ],
+    "items": [
+      {
+        "name": "FP&A & performance",
+        "what": "Orçamento, forecast e modelagem para a diretoria decidir com premissas claras e comparáveis.",
+        "deliverables": [
+          "Orçamento anual e forecast rolante",
+          "Real vs. orçado e DRE gerencial por unidade",
+          "Modelo financeiro de 5 anos",
+          "Painel de KPIs executivos"
+        ]
+      },
+      {
+        "name": "Tesouraria & liquidez",
+        "what": "Visibilidade de caixa no curto prazo e gestão ativa do capital de giro.",
+        "deliverables": [
+          "Fluxo de caixa rolante de 12 semanas",
+          "Gestão de capital de giro",
+          "Conciliação multibancos",
+          "Estruturação financeira"
+        ]
+      },
+      {
+        "name": "Automação financeira & dados",
+        "what": "Pipelines que substituem consolidações manuais e alimentam o BI com dados validados.",
+        "deliverables": [
+          "ETL contábil em Python e Parquet",
+          "Integração SQL com o ERP",
+          "Dashboards com trilha de auditoria",
+          "Validação automática de saldos"
+        ]
+      },
+      {
+        "name": "Suporte executivo & transações",
+        "what": "Apoio a CEOs, CFOs e conselhos em reestruturações, captações e processos de venda.",
+        "deliverables": [
+          "Data room e preparação para due diligence (sell-side)",
+          "Materiais para conselho e investidores",
+          "Reestruturação financeira",
+          "Interim management (CFO interino)"
+        ]
+      }
+    ]
+  },
+  "process": {
+    "num": "03",
+    "eyebrow": "Como funciona",
+    "title": "Do primeiro contato à entrega, sem surpresas.",
+    "steps": [
+      {
+        "title": "Conversa executiva",
+        "time": "30–60 min · sem custo",
+        "text": "Entendemos o contexto e o momento da empresa e avaliamos juntos se a SM6 é o parceiro certo. Se não for, dizemos."
+      },
+      {
+        "title": "Diagnóstico",
+        "time": "3–6 semanas",
+        "text": "Análise de números, processos e sistemas. Você recebe um relatório com prioridades, impacto estimado e proposta de escopo. Se a proposta for aceita, o diagnóstico já está incluído no valor mensal do projeto."
+      },
+      {
+        "title": "Execução",
+        "time": "conforme o escopo",
+        "text": "Projeto com escopo e prazo fechados, ou atuação interina na liderança financeira."
+      },
+      {
+        "title": "Acompanhamento",
+        "time": "opcional · mensal",
+        "text": "Rotina de revisão com a diretoria ou o conselho para sustentar o que foi implantado."
+      }
+    ],
+    "formats_title": "Formatos de contratação",
+    "formats": [
+      {
+        "name": "Projeto",
+        "text": "Escopo, prazo e entregáveis definidos na proposta."
+      },
+      {
+        "name": "Interim",
+        "text": "Liderança financeira temporária, com dedicação acordada."
+      },
+      {
+        "name": "Advisory mensal",
+        "text": "Acompanhamento recorrente para diretoria e conselho."
+      }
+    ],
+    "principles_title": "Princípios",
+    "principles": [
+      {
+        "title": "Diagnóstico preciso",
+        "text": "Medimos antes de propor: custos, margens e caixa no nível da transação."
+      },
+      {
+        "title": "Governança & controles",
+        "text": "Números defensáveis perante conselho, auditoria e investidores."
+      },
+      {
+        "title": "Automação & escala",
+        "text": "Menos planilha frágil, mais tempo da equipe para a análise."
+      },
+      {
+        "title": "Visão estratégica",
+        "text": "Planejamento a serviço da direção do negócio, não só do reporte."
+      }
+    ]
+  },
+  "cases": {
+    "num": "04",
+    "eyebrow": "Cases",
+    "title": "Quatro resultados, contados com discrição.",
+    "intro": "Resultados de projetos conduzidos por Ricardo Menezes, como executivo e por meio da SM6. Detalhes que identificariam clientes foram omitidos; as ilustrações são esquemáticas.",
+    "labels": {
+      "context": "Contexto",
+      "action": "Ação",
+      "result": "Resultado",
+      "illustrative": "Ilustrativo"
+    },
+    "items": [
+      {
+        "metric": "R$ 6 mi",
+        "metric_label": "de ganho pontual no EBITDA",
+        "title": "Revisão de custos (CPV) e governança de margens",
+        "context": "Distorções na alocação dos custos de produção entre unidades de negócio.",
+        "action": "Diagnóstico granular de custos e alinhamento entre Compras, Contabilidade e as áreas de produto para corrigir os critérios de alocação.",
+        "result": "Ganho pontual de R$ 6 milhões no EBITDA e margens por unidade que passaram a refletir a economia real de cada linha.",
+        "preview": "pnl",
+        "_nota": "Setor e porte omitidos de propósito (regra de confidencialidade)."
+      },
+      {
+        "metric": "0",
+        "metric_label": "consolidações manuais para alimentar o BI",
+        "title": "Pipeline contábil automatizado e BI com trilha de auditoria",
+        "context": "Contabilidade terceirizada e consolidação manual de razões, com retrabalho e KPIs atrasados.",
+        "action": "Pipeline de ETL em Python e Parquet que transforma razões contábeis em balancete e DRE reconciliados, com trilha de auditoria, validação de saldos e controle de exceções.",
+        "result": "Balancete e DRE reconciliados automaticamente, alimentando o BI sem consolidação manual.",
+        "preview": "pipeline"
+      },
+      {
+        "metric": "12 semanas",
+        "metric_label": "de caixa visível durante a venda",
+        "title": "Liquidez e due diligence em processo de venda (sell-side)",
+        "context": "Companhia em processo de venda, sem visibilidade de caixa no curto prazo e com documentação dispersa.",
+        "action": "Fluxo de caixa rolante de 12 semanas, estruturação do data room e validação financeira junto a assessores e compradores.",
+        "result": "Liquidez previsível semana a semana durante todo o processo e números da transação validados na due diligence.",
+        "preview": "cash",
+        "_nota": "Setor omitido de propósito (regra de confidencialidade)."
+      },
+      {
+        "metric": "−6%",
+        "metric_label": "nos custos operacionais anuais",
+        "title": "Área financeira estruturada do zero e fechamento de D+15 para D+5",
+        "context": "Operação sem área financeira formal, com fechamento manual e despesas sem controle centralizado.",
+        "action": "Estruturação da área financeira (orçamento, tesouraria e controle de despesas), automação de conciliações e do fechamento e renegociação de contratos com fornecedores.",
+        "result": "Custos operacionais 6% menores em base anual e fechamento mensal reduzido de D+15 para D+5.",
+        "preview": "bars"
+      }
+    ],
+    "note": "Dashboards e modelos completos são apresentados em reunião, sob acordo de confidencialidade."
+  },
+  "about": {
+    "num": "05",
+    "eyebrow": "Quem conduz",
+    "title": "Atendimento direto de quem assina o trabalho.",
+    "role": "Fundador",
+    "bio": [
+      "Executivo de finanças com mais de 15 anos em FP&A, controladoria e tesouraria — de analista a gerente de planejamento estratégico, com liderança de equipes de até 30 pessoas. Assessorou alta gestão, conselhos e investidores em orçamento, fechamento, auditorias externas e processos de M&A (sell-side e captação).",
+      "Desde 2020, por meio da SM6, assume projetos e posições interinas de liderança financeira, levando a empresas em crescimento ou transição o que normalmente só existe em grandes estruturas: rigor de controladoria, visão de negócio e automação de dados no mesmo profissional. Tem experiência em reportes para matrizes e parceiros no exterior (Reino Unido e França) e atende em português e inglês."
+    ],
+    "career_title": "Trajetória",
+    "career": [
+      {
+        "t": "SM6 Planejamento e Gestão",
+        "d": "Fundador · desde 2020"
+      },
+      {
+        "t": "GarantiaBR",
+        "d": "Especialista em Planejamento e Análise Financeira · 2025⁠–⁠2026"
+      },
+      {
+        "t": "Saint Paul Escola de Negócios",
+        "d": "Gerente de Tesouraria · 2024⁠–⁠2025"
+      },
+      {
+        "t": "ELLE Brasil",
+        "d": "Gerente Financeiro e Administrativo · 2020⁠–⁠2024"
+      },
+      {
+        "t": "Editora Globo",
+        "d": "De analista a gerente de planejamento estratégico · 2008⁠–⁠2019"
+      }
+    ],
+    "_nota_career": "Empresas citadas por decisão do dono; a SM6 aparece sem feitos próprios. Cargos e datas conforme o LinkedIn.",
+    "education_title": "Formação",
+    "education": [
+      {
+        "t": "MBA Executivo em Finanças",
+        "d": "Saint Paul Escola de Negócios · 2024⁠–⁠2025"
+      },
+      {
+        "t": "Vivência Prática em Mercado de Capitais",
+        "d": "B3 — Brasil, Bolsa, Balcão · 2020⁠–⁠2021"
+      },
+      {
+        "t": "Bacharelado em Ciências Econômicas",
+        "d": "Universidade Nove de Julho (UNINOVE) · 2006⁠–⁠2011"
+      }
+    ],
+    "_nota_education": "Conforme o currículo; FAAP omitida por decisão de copy.",
+    "linkedin_label": "Perfil no LinkedIn",
+    "photo_alt": "Ricardo Menezes, fundador da SM6",
+    "_nota_role": "O currículo mostra a SM6 como atuação PJ. 'Fundador' é seguro; use 'Sócio-fundador' só se houver sócios."
+  },
+  "ventures": {
+    "num": "06",
+    "eyebrow": "Laboratório",
+    "title": "O mesmo rigor, aplicado a produtos próprios.",
+    "intro": "Em paralelo ao trabalho com clientes, Ricardo Menezes desenvolve produtos próprios. Neles, testa na prática o que depois leva para as finanças das empresas: automação, dados e agentes de IA, sempre com supervisão humana.",
+    "link_label": "Ligação com finanças",
+    "items": [
+      {
+        "status": "Em desenvolvimento · núcleo testado",
+        "name": "BPI",
+        "tagline": "Agentes de IA para rotinas de pequenas e médias empresas",
+        "text": "Agentes de IA que coletam dados, fazem os cálculos e redigem os relatórios da operação, começando pelo relatório semanal da equipe. Nada sai sem aprovação do gestor, tudo fica registrado e os números são calculados em código, nunca pelo modelo de IA.",
+        "link": "controles, trilha de auditoria e reporte executivo."
+      },
+      {
+        "status": "Em estudo · validação com editoras",
+        "name": "Acerto",
+        "tagline": "Gestão da consignação editorial",
+        "text": "Sistema para editoras e pontos de venda controlarem livros e revistas em consignação: remessas, vendas, devoluções e acertos. Os dois lados veem o mesmo número, e a nota fiscal de consignação sai correta.",
+        "link": "conciliação, ciclo de caixa e recebíveis."
+      },
+      {
+        "status": "Protótipo · primeira edição em teste",
+        "name": "Radar Luxo",
+        "tagline": "Mercado de luxo internacional, com contexto para o Brasil",
+        "text": "Briefing editorial sobre lançamentos e movimentos do mercado de luxo internacional, com o contexto que o leitor brasileiro precisa: preço, câmbio, importação e disponibilidade. Monitoramento apoiado por agentes de IA, curadoria humana.",
+        "link": "formação de preço: câmbio, impostos de importação e margem."
+      }
+    ],
+    "note": "Produtos em fase inicial, desenvolvidos em paralelo. O trabalho com clientes vem primeiro.",
+    "_revisar": "Nomes provisórios e textos a alinhar conforme os projetos avançarem (status, descrição e ligação com finanças)."
+  },
+  "faq": {
+    "num": "07",
+    "eyebrow": "Perguntas frequentes",
+    "title": "Antes da primeira conversa.",
+    "items": [
+      {
+        "q": "Que porte de empresa a SM6 atende?",
+        "a": "De operações enxutas, que precisam estruturar o financeiro do zero, a grupos com unidades de grande porte. O ponto em comum é o momento: crescimento, reestruturação ou transação."
+      },
+      {
+        "q": "O trabalho é remoto ou presencial?",
+        "a": "Híbrido. Presencial em São Paulo quando faz diferença (workshops, reuniões de conselho, fechamento) e remoto para o restante do Brasil e para empresas no exterior."
+      },
+      {
+        "q": "Como funciona a confidencialidade?",
+        "a": "Assinamos acordo de confidencialidade antes do diagnóstico. Sempre que possível, os dados permanecem no ambiente do cliente, e cases só são divulgados de forma anonimizada. Ferramentas de IA nunca recebem dados pessoais, sensíveis ou de clientes."
+      },
+      {
+        "q": "A SM6 substitui a contabilidade ou o time financeiro?",
+        "a": "Não. Trabalhamos junto com a contabilidade, interna ou terceirizada, e com o time atual, fortalecendo processos em vez de criar dependência."
+      },
+      {
+        "q": "Quais ferramentas são usadas?",
+        "a": "Excel avançado e VBA, Power BI e Tableau, Python e SQL, IA aplicada com supervisão humana e experiência em ERPs como SAP, TOTVS e Oracle. A ferramenta segue o problema, não o contrário."
+      },
+      {
+        "q": "Como é a cobrança?",
+        "a": "Projetos têm escopo e valor fechados na proposta; atuações interinas e de advisory são mensais. A proposta é apresentada depois do diagnóstico."
+      }
+    ]
+  },
+  "contact": {
+    "num": "08",
+    "eyebrow": "Contato",
+    "title": "Vamos conversar sobre o momento da sua empresa.",
+    "intro": "Conte o contexto em poucas linhas. Respondemos com sugestões de horário para uma conversa de 30 a 60 minutos.",
+    "email_label": "E-mail",
+    "whatsapp_label": "WhatsApp",
+    "whatsapp_text": "Olá, gostaria de agendar uma conversa com a SM6.",
+    "location_label": "Localização",
+    "location": "São Paulo · atendimento no Brasil e no exterior",
+    "form": {
+      "name": "Nome",
+      "company": "Empresa",
+      "role": "Cargo",
+      "email": "E-mail corporativo",
+      "topic": "Assunto",
+      "topics": [
+        "Planejamento e FP&A",
+        "Caixa e tesouraria",
+        "Automação e dados",
+        "Transação / M&A",
+        "CFO interino",
+        "Outro"
+      ],
+      "message": "Contexto",
+      "message_placeholder": "Em poucas linhas: o que está acontecendo e o que você gostaria de resolver.",
+      "privacy": "Ao enviar, sua mensagem é entregue por e-mail por meio do FormSubmit (serviço de terceiros usado apenas para isso). Os dados servem exclusivamente para responder ao seu contato, conforme a LGPD.",
+      "submit": "Enviar mensagem",
+      "subject": "Novo contato via site SM6 (PT)"
+    }
+  },
+  "footer": {
+    "legal": "São Paulo · Brasil",
+    "cnpj_label": "CNPJ"
+  },
+  "thanks": {
+    "file": "obrigado.html",
+    "title": "Mensagem recebida",
+    "h1": "Mensagem recebida.",
+    "text": "Obrigado pelo contato. Em breve enviaremos sugestões de horário para a conversa.",
+    "back": "Voltar ao site"
+  },
+  "notfound": {
+    "title": "Página não encontrada",
+    "h1": "Página não encontrada.",
+    "text": "O endereço pode ter mudado. Volte ao início ou fale com a gente.",
+    "back": "Ir para o início"
+  },
+  "preview": {
+    "pnl": {
+      "aria": "Ilustração: DRE gerencial indexada antes e depois da revisão de custos",
+      "head": "DRE GERENCIAL",
+      "before": "ANTES",
+      "after": "DEPOIS",
+      "rows": [
+        "Receita líquida",
+        "(−) CPV",
+        "Margem bruta",
+        "(−) Despesas operacionais"
+      ],
+      "total": "EBITDA",
+      "cap": "Valores indexados (receita = 100)"
+    },
+    "pipeline": {
+      "aria": "Ilustração: pipeline de dados dos razões contábeis aos dashboards de BI",
+      "boxes": [
+        [
+          "Razões",
+          "contábeis"
+        ],
+        [
+          "ETL",
+          "Python"
+        ],
+        [
+          "Parquet",
+          "camada de dados"
+        ],
+        [
+          "Validação ✓",
+          "saldos e auditoria"
+        ],
+        [
+          "Balancete · DRE",
+          "reconciliados"
+        ],
+        [
+          "Dashboards",
+          "BI gerencial"
+        ]
+      ],
+      "cap": "Arquitetura do pipeline"
+    },
+    "cash": {
+      "aria": "Ilustração: fluxo de caixa rolante de 12 semanas",
+      "head": "CAIXA · 12 SEMANAS",
+      "actual": "Realizado",
+      "forecast": "Projetado",
+      "min": "Mínimo",
+      "week": "S",
+      "cap": "Horizonte rolante de 12 semanas"
+    },
+    "bars": {
+      "aria": "Ilustração: indicadores indexados antes e depois (base 100)",
+      "head": "INDICADORES · BASE 100",
+      "before": "Antes",
+      "after": "Depois",
+      "rows": [
+        {
+          "label": "Prazo de fechamento",
+          "after": 33
+        },
+        {
+          "label": "Custos operacionais",
+          "after": 94
+        }
+      ],
+      "cap": "Valores indexados (antes = 100)"
+    }
+  }
+}

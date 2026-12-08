@@ -1,0 +1,506 @@
+{
+  "lang": "en",
+  "og_locale": "en_US",
+  "subtitle": "Planning & Management",
+  "meta": {
+    "title": "SM6 Planning & Management · FP&A, treasury and interim CFO in São Paulo",
+    "description": "Corporate finance executive for projects and interim roles: FP&A, treasury, data automation and M&A support. Engaged through SM6 Planning & Management.",
+    "og_title": "SM6 Planning & Management",
+    "og_description": "Reliable numbers for the decisions that can’t wait, from operations to the boardroom. FP&A, treasury, data and M&A."
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "menu_open": "Open menu",
+    "nav_label": "Main",
+    "nav": [
+      {
+        "href": "#quando",
+        "label": "When to call us"
+      },
+      {
+        "href": "#servicos",
+        "label": "Services"
+      },
+      {
+        "href": "#como-funciona",
+        "label": "How it works"
+      },
+      {
+        "href": "#cases",
+        "label": "Cases"
+      },
+      {
+        "href": "#quem-conduz",
+        "label": "Who leads"
+      }
+    ],
+    "lang_label": "PT",
+    "lang_aria": "Versão em português",
+    "cta": "Book a call",
+    "home_aria": "SM6 Planning & Management — home",
+    "top_aria": "Back to top"
+  },
+  "hero": {
+    "eyebrow": "Corporate finance · São Paulo",
+    "h1": "Reliable numbers for the decisions that <em>can’t wait</em>, from operations to the boardroom.",
+    "lead": "Planning, cash and data for CEOs, CFOs and boards. Fixed-scope projects or interim finance leadership, delivered by an executive with 15+ years in corporate finance.",
+    "cta_primary": "Book a call",
+    "cta_secondary": "See how it works",
+    "summary_title": "At a glance",
+    "summary": [
+      {
+        "k": "For",
+        "v": "Companies in growth, restructuring or transaction phases — from lean operations to multi-unit groups."
+      },
+      {
+        "k": "Delivers",
+        "v": "FP&A, treasury, data automation and M&A support."
+      },
+      {
+        "k": "Starts with",
+        "v": "A free 30- to 60-minute call and a diagnostic with a defined scope."
+      },
+      {
+        "k": "Led by",
+        "v": "Ricardo Menezes, personally, end to end."
+      }
+    ]
+  },
+  "triggers": {
+    "num": "01",
+    "eyebrow": "When to call us",
+    "title": "Six situations where we usually get the call.",
+    "intro": "If any of them sounds familiar, it’s worth a conversation.",
+    "front_label": "Practice",
+    "items": [
+      {
+        "title": "Cash surprises you every month.",
+        "text": "Unplanned outflows and decisions made by looking at today’s balance.",
+        "front": "Treasury & liquidity"
+      },
+      {
+        "title": "The budget never leaves the spreadsheet.",
+        "text": "Versions that don’t reconcile, forgotten assumptions and a forecast leadership doesn’t trust.",
+        "front": "FP&A & performance"
+      },
+      {
+        "title": "The close runs late and KPIs arrive stale.",
+        "text": "Manual consolidation, rework and numbers that arrive after the decision was made.",
+        "front": "Automation & data"
+      },
+      {
+        "title": "Margins don’t match what operations sees.",
+        "text": "Misallocated costs hide which lines make money and which ones burn cash.",
+        "front": "FP&A & performance"
+      },
+      {
+        "title": "A sale, fundraising or due diligence is ahead.",
+        "text": "Buyers and investors will test every number. Better to have them ready beforehand.",
+        "front": "Transactions (M&A)"
+      },
+      {
+        "title": "The CFO seat is empty — or overloaded.",
+        "text": "A transition, accelerated growth or a project that doesn’t fit the team’s routine.",
+        "front": "Interim management"
+      }
+    ]
+  },
+  "services": {
+    "num": "02",
+    "eyebrow": "Services",
+    "title": "Four practices, the same rigor.",
+    "intro": "Every engagement combines business judgment with data tools — Python, SQL and BI — so information arrives fast, reconciled and auditable.",
+    "cols": [
+      "Practice",
+      "What we do",
+      "Typical deliverables"
+    ],
+    "items": [
+      {
+        "name": "FP&A & performance",
+        "what": "Budgeting, forecasting and modeling so leadership decides on clear, comparable assumptions.",
+        "deliverables": [
+          "Annual budget and rolling forecast",
+          "Actual vs. budget and management P&L by unit",
+          "5-year financial model",
+          "Executive KPI dashboard"
+        ]
+      },
+      {
+        "name": "Treasury & liquidity",
+        "what": "Short-term cash visibility and active working capital management.",
+        "deliverables": [
+          "12-week rolling cash flow forecast",
+          "Working capital management",
+          "Multi-bank reconciliation",
+          "Financial structuring"
+        ]
+      },
+      {
+        "name": "Finance automation & data",
+        "what": "Pipelines that replace manual consolidation and feed BI with validated data.",
+        "deliverables": [
+          "Accounting ETL in Python and Parquet",
+          "SQL integration with the ERP",
+          "Dashboards with audit trail",
+          "Automated balance validation"
+        ]
+      },
+      {
+        "name": "Executive support & transactions",
+        "what": "Support for CEOs, CFOs and boards in restructurings, fundraising and sale processes.",
+        "deliverables": [
+          "Data room and sell‑side due diligence readiness",
+          "Board and investor materials",
+          "Financial restructuring",
+          "Interim management (interim CFO)"
+        ]
+      }
+    ]
+  },
+  "process": {
+    "num": "03",
+    "eyebrow": "How it works",
+    "title": "From first contact to delivery, with no surprises.",
+    "steps": [
+      {
+        "title": "Executive call",
+        "time": "30–60 min · free",
+        "text": "We understand your context and timing, and assess together whether SM6 is the right partner. If it isn’t, we’ll say so."
+      },
+      {
+        "title": "Diagnostic",
+        "time": "3–6 weeks",
+        "text": "A review of numbers, processes and systems. You receive a report with priorities, estimated impact and a proposed scope. If you accept the proposal, the diagnostic is included in the monthly fee."
+      },
+      {
+        "title": "Execution",
+        "time": "per scope",
+        "text": "A project with fixed scope and timeline, or interim leadership of the finance function."
+      },
+      {
+        "title": "Follow-up",
+        "time": "optional · monthly",
+        "text": "A review routine with leadership or the board to sustain what was implemented."
+      }
+    ],
+    "formats_title": "Engagement models",
+    "formats": [
+      {
+        "name": "Project",
+        "text": "Scope, timeline and deliverables defined in the proposal."
+      },
+      {
+        "name": "Interim",
+        "text": "Temporary finance leadership with agreed time commitment."
+      },
+      {
+        "name": "Monthly advisory",
+        "text": "Recurring support for leadership and the board."
+      }
+    ],
+    "principles_title": "Principles",
+    "principles": [
+      {
+        "title": "Precise diagnostics",
+        "text": "We measure before we recommend: costs, margins and cash at transaction level."
+      },
+      {
+        "title": "Governance & controls",
+        "text": "Numbers that stand up to boards, auditors and investors."
+      },
+      {
+        "title": "Automation & scale",
+        "text": "Fewer fragile spreadsheets, more team time for analysis."
+      },
+      {
+        "title": "Strategic vision",
+        "text": "Planning that steers the business, not just reports on it."
+      }
+    ]
+  },
+  "cases": {
+    "num": "04",
+    "eyebrow": "Cases",
+    "title": "Four results, told with discretion.",
+    "intro": "Results from work led by Ricardo Menezes, as an in-house executive and through SM6. Details that would identify clients are omitted; illustrations are schematic.",
+    "labels": {
+      "context": "Context",
+      "action": "Action",
+      "result": "Result",
+      "illustrative": "Illustrative"
+    },
+    "items": [
+      {
+        "metric": "BRL 6M",
+        "metric_label": "one-off EBITDA uplift",
+        "title": "Cost (COGS) review and margin governance",
+        "context": "Distortions in how production costs were allocated across business units.",
+        "action": "Granular cost diagnostics and alignment across Procurement, Accounting and product teams to correct allocation criteria.",
+        "result": "One-off BRL 6M EBITDA uplift and unit margins that now reflect the true economics of each line.",
+        "preview": "pnl"
+      },
+      {
+        "metric": "0",
+        "metric_label": "manual consolidations to feed BI",
+        "title": "Automated accounting pipeline and BI with audit trail",
+        "context": "Outsourced accounting and manual general ledger consolidation, with rework and late KPIs.",
+        "action": "Python and Parquet ETL pipeline turning general ledgers into reconciled trial balance and P&L, with audit trail, balance validation and exception handling.",
+        "result": "Trial balance and P&L reconciled automatically, feeding BI with no manual consolidation.",
+        "preview": "pipeline"
+      },
+      {
+        "metric": "12 weeks",
+        "metric_label": "of cash visibility during the sale",
+        "title": "Liquidity and due diligence in a sell‑side process",
+        "context": "Company in a sale process with no short‑term cash visibility and scattered documentation.",
+        "action": "12-week rolling cash flow forecast, data room structuring and financial validation alongside advisors and buyers.",
+        "result": "Week-by-week liquidity predictability throughout the process and transaction financials validated in due diligence.",
+        "preview": "cash"
+      },
+      {
+        "metric": "−6%",
+        "metric_label": "in annual operating costs",
+        "title": "Finance function built from scratch and the close cut from 15 to 5 days",
+        "context": "Operation with no formal finance function, a manual close and no central expense control.",
+        "action": "Finance function set up (budgeting, treasury, expense control), automated reconciliations and close, and supplier contract renegotiation.",
+        "result": "Annual operating costs down 6% and the monthly close cut from 15 to 5 days.",
+        "preview": "bars"
+      }
+    ],
+    "note": "Full dashboards and models are presented in meetings, under a confidentiality agreement."
+  },
+  "about": {
+    "num": "05",
+    "eyebrow": "Who leads",
+    "title": "Direct access to the person who signs the work.",
+    "role": "Founder",
+    "bio": [
+      "Finance executive with 15+ years in FP&A, business controlling and treasury — from analyst to strategic planning manager, leading teams of up to 30 people. Has advised senior management, boards and investors on budgeting, the close, external audits and M&A processes (sell‑side and fundraising).",
+      "Since 2020, through SM6, he takes on projects and interim finance leadership roles, giving companies in growth or transition what usually exists only inside large organizations: controlling rigor, business judgment and data automation in one person. He has reported to headquarters and partners abroad (United Kingdom and France) and works in Portuguese and English."
+    ],
+    "career_title": "Track record",
+    "career": [
+      {
+        "t": "SM6 Planejamento e Gestão",
+        "d": "Founder · since 2020"
+      },
+      {
+        "t": "GarantiaBR",
+        "d": "Financial Planning & Analysis Specialist · 2025⁠–⁠2026"
+      },
+      {
+        "t": "Saint Paul Escola de Negócios",
+        "d": "Treasury Manager · 2024⁠–⁠2025"
+      },
+      {
+        "t": "ELLE Brasil",
+        "d": "Finance & Administration Manager · 2020⁠–⁠2024"
+      },
+      {
+        "t": "Editora Globo",
+        "d": "From analyst to strategic planning manager · 2008⁠–⁠2019"
+      }
+    ],
+    "education_title": "Education",
+    "education": [
+      {
+        "t": "Executive MBA in Finance",
+        "d": "Saint Paul Escola de Negócios · 2024⁠–⁠2025"
+      },
+      {
+        "t": "Capital Markets Practical Program",
+        "d": "B3 — Brasil, Bolsa, Balcão · 2020⁠–⁠2021"
+      },
+      {
+        "t": "Bachelor’s Degree in Economics",
+        "d": "Universidade Nove de Julho (UNINOVE) · 2006⁠–⁠2011"
+      }
+    ],
+    "linkedin_label": "LinkedIn profile",
+    "photo_alt": "Ricardo Menezes, founder of SM6"
+  },
+  "ventures": {
+    "num": "06",
+    "eyebrow": "The lab",
+    "title": "The same rigor, applied to his own products.",
+    "intro": "Alongside client work, Ricardo Menezes builds his own products. They double as a testing ground for what he brings to client finance teams: automation, data and AI agents, always with a human in the loop.",
+    "link_label": "Finance connection",
+    "items": [
+      {
+        "status": "In development · core tested",
+        "name": "BPI",
+        "tagline": "AI agents for small and mid-sized company routines",
+        "text": "AI agents that gather data, run the calculations and draft operational reports, starting with the team’s weekly report. Nothing goes out without the manager’s approval, everything is logged, and numbers are calculated in code, never by the AI model.",
+        "link": "controls, audit trail and executive reporting."
+      },
+      {
+        "status": "In research · validating with publishers",
+        "name": "Acerto",
+        "tagline": "Managing publishing consignment",
+        "text": "A system for publishers and points of sale to manage books and magazines on consignment: shipments, sales, returns and settlements. Both sides see the same numbers, and Brazil’s consignment tax invoices are issued correctly.",
+        "link": "reconciliation, cash cycle and receivables."
+      },
+      {
+        "status": "Prototype · first issue in testing",
+        "name": "Radar Luxo",
+        "tagline": "The international luxury market, with context for Brazil",
+        "text": "An editorial briefing on launches and moves in the international luxury market, with the context Brazilian readers need: price, exchange rate, import costs and availability. AI-assisted monitoring, human curation.",
+        "link": "pricing: FX, import duties and margin."
+      }
+    ],
+    "note": "Early-stage products, built on the side. Client work comes first."
+  },
+  "faq": {
+    "num": "07",
+    "eyebrow": "FAQ",
+    "title": "Before the first call.",
+    "items": [
+      {
+        "q": "What size of company does SM6 work with?",
+        "a": "From lean operations that need to build finance from scratch to groups with large business units. What they share is the moment: growth, restructuring or a transaction."
+      },
+      {
+        "q": "Is the work remote or on-site?",
+        "a": "Hybrid. On-site in São Paulo when it matters (workshops, board meetings, the close) and remote for the rest of Brazil and companies abroad."
+      },
+      {
+        "q": "How is confidentiality handled?",
+        "a": "We sign a confidentiality agreement before the diagnostic. Whenever possible, data stays in the client’s environment, and cases are only published anonymized. AI tools never receive personal, sensitive or client data."
+      },
+      {
+        "q": "Does SM6 replace the accounting or finance team?",
+        "a": "No. We work alongside your accounting (in-house or outsourced) and your current team, strengthening processes instead of creating dependency."
+      },
+      {
+        "q": "Which tools do you use?",
+        "a": "Advanced Excel and VBA, Power BI and Tableau, Python and SQL, applied AI under human supervision, and hands-on experience with ERPs such as SAP, TOTVS and Oracle. The tool follows the problem, not the other way around."
+      },
+      {
+        "q": "How is the work priced?",
+        "a": "Projects have scope and fees fixed in the proposal; interim and advisory work is billed monthly. The proposal comes after the diagnostic."
+      }
+    ]
+  },
+  "contact": {
+    "num": "08",
+    "eyebrow": "Contact",
+    "title": "Let’s talk about where your company stands.",
+    "intro": "Share the context in a few lines. We’ll reply with suggested times for a 30–60 minute call.",
+    "email_label": "E-mail",
+    "whatsapp_label": "WhatsApp",
+    "whatsapp_text": "Hello, I would like to schedule a call with SM6.",
+    "location_label": "Location",
+    "location": "São Paulo · serving clients in Brazil and abroad",
+    "form": {
+      "name": "Name",
+      "company": "Company",
+      "role": "Role",
+      "email": "Work e-mail",
+      "topic": "Topic",
+      "topics": [
+        "Planning and FP&A",
+        "Cash and treasury",
+        "Automation and data",
+        "Transaction / M&A",
+        "Interim CFO",
+        "Other"
+      ],
+      "message": "Context",
+      "message_placeholder": "In a few lines: what is happening and what you would like to solve.",
+      "privacy": "Your message is delivered by e-mail through FormSubmit, a third-party service used only for this purpose. Your data is used solely to reply to you, in line with Brazil’s data protection law (LGPD).",
+      "submit": "Send message",
+      "subject": "New contact from SM6 website (EN)"
+    }
+  },
+  "footer": {
+    "legal": "São Paulo · Brazil",
+    "cnpj_label": "Tax ID (CNPJ)"
+  },
+  "thanks": {
+    "file": "thank-you.html",
+    "title": "Message received",
+    "h1": "Message received.",
+    "text": "Thank you for reaching out. We’ll get back to you shortly with suggested times for a call.",
+    "back": "Back to the site"
+  },
+  "notfound": {
+    "title": "Page not found",
+    "h1": "Page not found.",
+    "text": "The address may have changed. Go back to the home page or get in touch.",
+    "back": "Go to home page"
+  },
+  "preview": {
+    "pnl": {
+      "aria": "Illustration: indexed management P&L before and after the cost review",
+      "head": "MANAGEMENT P&L",
+      "before": "BEFORE",
+      "after": "AFTER",
+      "rows": [
+        "Net revenue",
+        "(−) COGS",
+        "Gross margin",
+        "(−) Operating expenses"
+      ],
+      "total": "EBITDA",
+      "cap": "Indexed values (revenue = 100)",
+      "decimal": "."
+    },
+    "pipeline": {
+      "aria": "Illustration: data pipeline from general ledgers to BI dashboards",
+      "boxes": [
+        [
+          "General",
+          "ledgers"
+        ],
+        [
+          "ETL",
+          "Python"
+        ],
+        [
+          "Parquet",
+          "data layer"
+        ],
+        [
+          "Validation ✓",
+          "balances and audit"
+        ],
+        [
+          "Trial bal. · P&L",
+          "reconciled"
+        ],
+        [
+          "Dashboards",
+          "management BI"
+        ]
+      ],
+      "cap": "Pipeline architecture"
+    },
+    "cash": {
+      "aria": "Illustration: 12-week rolling cash flow forecast",
+      "head": "CASH · 12 WEEKS",
+      "actual": "Actual",
+      "forecast": "Forecast",
+      "min": "Minimum",
+      "week": "W",
+      "cap": "12-week rolling horizon"
+    },
+    "bars": {
+      "aria": "Illustration: indexed indicators before and after (base 100)",
+      "head": "INDICATORS · BASE 100",
+      "before": "Before",
+      "after": "After",
+      "rows": [
+        {
+          "label": "Time to close",
+          "after": 33
+        },
+        {
+          "label": "Operating costs",
+          "after": 94
+        }
+      ],
+      "cap": "Indexed values (before = 100)"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+# Saída gerada pelo build (o GitHub Actions gera e publica)
+v3/dist/
+v3/.og-*.html
+__pycache__/
+# Documentos internos e pessoais (fora do repositório público)
+about/
+v3/_PROPOSTA-V3.md
+_brand/
+# Ferramentas locais de agentes de IA
+.claude/
+AGENTS.md
+CLAUDE.md
