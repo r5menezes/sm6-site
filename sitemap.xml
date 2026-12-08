@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://sm6g.com.br/</loc>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://r5menezes.github.io/sm6-site/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://r5menezes.github.io/sm6-site/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://r5menezes.github.io/sm6-site/en/"/>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
-    <loc>https://sm6g.com.br/en/</loc>
-    <lastmod>2026-08-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://r5menezes.github.io/sm6-site/en/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://r5menezes.github.io/sm6-site/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://r5menezes.github.io/sm6-site/en/"/>
+    <lastmod>2026-12-03</lastmod>
   </url>
 </urlset>

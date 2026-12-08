@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sm6g.com.br/sitemap.xml
+Sitemap: https://r5menezes.github.io/sm6-site/sitemap.xml

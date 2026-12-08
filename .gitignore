@@ -1,0 +1,13 @@
+# Arquivos grandes/pessoais que não devem ir para o repositório público
+_brand/*.zip
+# Temporários do build da v3
+v3/.og-*.html
+__pycache__/
+# Documentos pessoais de referência (CV, LinkedIn, fotos originais)
+about/
+# Ferramentas locais de agentes de IA (ficam fora do repositório público)
+.claude/
+AGENTS.md
+CLAUDE.md
+# Exploração de marca (pausada)
+_brand/

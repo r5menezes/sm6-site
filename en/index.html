@@ -2,502 +2,442 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>SM6 · Financial Planning &amp; Management</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="SM6 — financial planning, FP&amp;A and treasury for CEOs, CFOs and business owners. São Paulo, Brazil.">
+  <title>SM6 · Planning &amp; Management — FP&amp;A, Treasury and Executive Support</title>
+  <meta name="description" content="Corporate finance boutique in São Paulo, Brazil. FP&amp;A, treasury, finance automation and executive support in M&amp;A and interim management (interim CFO) for CEOs, CFOs and boards.">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://sm6g.com.br/en/">
+  <meta name="theme-color" content="#0F233C">
 
-  <!-- Open Graph -->
+  <link rel="canonical" href="https://r5menezes.github.io/sm6-site/en/">
+  <link rel="alternate" hreflang="pt-BR" href="https://r5menezes.github.io/sm6-site/">
+  <link rel="alternate" hreflang="en" href="https://r5menezes.github.io/sm6-site/en/">
+  <link rel="alternate" hreflang="x-default" href="https://r5menezes.github.io/sm6-site/">
+
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="SM6 · Financial Planning &amp; Management">
-  <meta property="og:description" content="Financial planning, FP&amp;A and treasury for CEOs, CFOs and business owners. São Paulo, Brazil.">
-  <meta property="og:url" content="https://sm6g.com.br/en/">
-  <meta property="og:site_name" content="SM6 Financial Planning &amp; Management">
-  <meta property="og:image" content="https://sm6g.com.br/og-image.png">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:site_name" content="SM6 Planning &amp; Management">
+  <meta property="og:title" content="SM6 · Planning &amp; Management">
+  <meta property="og:description" content="Financial intelligence and governance for executive decisions. FP&amp;A, treasury, data and M&amp;A.">
+  <meta property="og:url" content="https://r5menezes.github.io/sm6-site/en/">
+  <meta property="og:image" content="https://r5menezes.github.io/sm6-site/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="SM6 · Financial Planning &amp; Management">
-  <meta name="twitter:description" content="Financial planning, FP&amp;A and treasury for CEOs, CFOs and business owners. São Paulo, Brazil.">
-  <meta name="twitter:image" content="https://sm6g.com.br/og-image.png">
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 110'%3E%3Ctext x='6' y='78' font-family='Georgia,serif' font-size='80' font-weight='400' fill='%23A24E2E'%3E6%3C/text%3E%3Cg transform='rotate(180 38 46)'%3E%3Ctext x='14' y='60' font-family='Georgia,serif' font-size='80' font-weight='400' fill='%235A2A2E'%3E6%3C/text%3E%3C/g%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 
-  <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "name": "SM6 Financial Planning & Management",
-    "description": "Financial planning, FP&A and treasury for CEOs, CFOs and business owners.",
-    "url": "https://sm6g.com.br/en/",
+    "name": "SM6 Planning & Management",
+    "alternateName": "SM6 Planejamento e Gestão",
+    "description": "Corporate finance boutique: FP&A, treasury, finance automation and executive support in M&A and interim management.",
+    "url": "https://r5menezes.github.io/sm6-site/en/",
     "telephone": "+5511945427919",
     "email": "r5menezes@live.com",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "São Paulo",
-      "addressRegion": "SP",
-      "addressCountry": "BR"
-    },
+    "address": {"@type": "PostalAddress", "addressLocality": "São Paulo", "addressRegion": "SP", "addressCountry": "BR"},
     "areaServed": "BR",
-    "serviceType": ["Financial Planning", "FP&A", "Treasury", "Cash Flow Management", "Executive Support"],
-    "founder": {
-      "@type": "Person",
-      "name": "R. Menezes"
-    },
-    "sameAs": []
+    "knowsAbout": ["FP&A", "Treasury", "Cash flow", "Business controlling", "M&A", "Due diligence", "Interim management", "Interim CFO", "Business Intelligence"],
+    "serviceType": ["FP&A and performance", "Treasury and liquidity", "Finance automation and BI", "Executive support and transactions (M&A)"]
   }
   </script>
 
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Fraunces:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-  <style>
-    :root{
-      --paper:#FBFAF6; --ink:#161513; --terra:#A24E2E; --burgundy:#5A2A2E;
-      --sand:#E8E2D5; --rule:#D9D2C0; --muted:#7a736a; --soft:#3a352e;
-      --maxw:1180px;
-    }
-    [data-theme="dark"]{
-      --paper:#1a1917; --ink:#f0ede8; --terra:#d68a5e; --burgundy:#c49a8a;
-      --sand:#2a2824; --rule:#3a3730; --muted:#9a948a; --soft:#c0b8aa;
-    }
-    @media(prefers-color-scheme:dark){
-      :root:not([data-theme="light"]){
-        --paper:#1a1917; --ink:#f0ede8; --terra:#d68a5e; --burgundy:#c49a8a;
-        --sand:#2a2824; --rule:#3a3730; --muted:#9a948a; --soft:#c0b8aa;
-      }
-    }
-    *{box-sizing:border-box;}
-    html{scroll-behavior:smooth;}
-    body{
-      margin:0; background:var(--paper); color:var(--ink);
-      font-family:'Inter',sans-serif; font-weight:400;
-      -webkit-font-smoothing:antialiased; line-height:1.6;
-    }
-    a{color:inherit; text-decoration:none;}
-    .wrap{max-width:var(--maxw); margin:0 auto; padding:0 40px;}
-    .eyebrow{font-size:11px; letter-spacing:.22em; text-transform:uppercase; color:var(--terra); font-weight:600;}
-    .eyebrow.muted{color:var(--muted);}
-
-    .lockup{
-      font-family:'Instrument Serif',serif; font-style:italic; font-weight:400;
-      line-height:.95; letter-spacing:-.04em; color:var(--ink);
-      display:inline-block; white-space:nowrap;
-    }
-    .lockup .mk{vertical-align:super; margin-left:.04em;}
-    .lockup.lite{color:var(--paper);}
-
-    header.nav{
-      position:sticky; top:0; z-index:50;
-      background:rgba(251,250,246,.86); backdrop-filter:blur(10px);
-      border-bottom:1px solid var(--rule);
-    }
-    [data-theme="dark"] header.nav{
-      background:rgba(26,25,23,.86);
-    }
-    @media(prefers-color-scheme:dark){
-      :root:not([data-theme="light"]) header.nav{background:rgba(26,25,23,.86);}
-    }
-    .nav .wrap{display:flex; align-items:center; justify-content:space-between; height:74px;}
-    .nav .links{display:flex; gap:34px; align-items:center;}
-    .nav .links a{font-size:13.5px; color:var(--soft); letter-spacing:.01em; transition:color .2s;}
-    .nav .links a:hover{color:var(--terra);}
-    .nav .cta{
-      font-size:13px; font-weight:600; padding:10px 22px; border-radius:999px;
-      background:var(--terra); color:#fff; transition:all .2s;
-      letter-spacing:.02em;
-    }
-    .nav .cta:hover{background:var(--burgundy);}
-    .nav .burger{display:none;}
-
-    /* ---------- Theme Toggle ---------- */
-    .theme-toggle{
-      background:none; border:1px solid var(--rule); border-radius:999px;
-      width:36px; height:36px; display:flex; align-items:center; justify-content:center;
-      cursor:pointer; transition:all .2s; color:var(--soft); font-size:16px;
-      padding:0; flex-shrink:0;
-    }
-    .theme-toggle:hover{border-color:var(--terra); color:var(--terra);}
-
-    .hero{padding:108px 0 96px; position:relative; overflow:hidden;}
-    .hero .wrap{position:relative;}
-    .hero-eyebrow{margin-bottom:26px;}
-    .hero h1{
-      font-family:'Instrument Serif',serif; font-style:italic; font-weight:400;
-      font-size:clamp(40px, 6.4vw, 78px); line-height:1.02; letter-spacing:-.025em;
-      margin:0; max-width:14ch; color:var(--ink);
-    }
-    .hero h1 .accent{color:var(--burgundy);}
-    .hero .sub{
-      font-size:clamp(15px,1.5vw,18px); line-height:1.6; color:var(--soft);
-      max-width:52ch; margin:28px 0 0;
-    }
-    .hero .actions{display:flex; gap:14px; margin-top:40px; flex-wrap:wrap;}
-    .btn{font-size:14px; font-weight:500; padding:14px 26px; border-radius:999px; transition:all .2s; cursor:pointer; border:1px solid transparent; display:inline-flex; align-items:center; gap:9px;}
-    .btn-primary{background:var(--ink); color:var(--paper);}
-    .btn-primary:hover{background:var(--burgundy);}
-    .btn-ghost{border-color:var(--rule); color:var(--ink); background:transparent;}
-    .btn-ghost:hover{border-color:var(--ink);}
-    .hero-mark{
-      position:absolute; right:-40px; top:50%; transform:translateY(-50%);
-      opacity:.5; pointer-events:none;
-    }
-
-    section{padding:96px 0; border-top:1px solid var(--rule);}
-    .sec-head{margin-bottom:54px; max-width:62ch;}
-    .sec-head h2{
-      font-family:'Fraunces',serif; font-weight:500; font-size:clamp(28px,3.4vw,40px);
-      line-height:1.12; letter-spacing:-.015em; margin:14px 0 0; color:var(--ink);
-    }
-    .sec-head p{font-size:15.5px; color:var(--soft); margin:16px 0 0; max-width:54ch;}
-
-    .sobre{display:grid; grid-template-columns:1.1fr .9fr; gap:64px; align-items:start;}
-    .sobre .lead{
-      font-family:'Instrument Serif',serif; font-style:italic; font-weight:400;
-      font-size:clamp(22px,2.5vw,30px); line-height:1.32; letter-spacing:-.015em;
-      color:var(--ink); margin:0;
-    }
-    .sobre .body p{font-size:15px; line-height:1.7; color:var(--soft); margin:0 0 16px;}
-    .sobre .body p:last-child{margin-bottom:0;}
-    .sobre-quote{
-      border-left:2px solid var(--terra); padding-left:20px; margin-top:30px;
-      font-family:'Instrument Serif',serif; font-style:italic; font-size:19px; color:var(--ink); line-height:1.4;
-    }
-
-    .pillars{display:grid; grid-template-columns:repeat(2,1fr); gap:2px; background:var(--rule); border:1px solid var(--rule);}
-    .pillar{background:var(--paper); padding:40px 38px;}
-    .pillar .n{font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--terra); letter-spacing:.1em;}
-    .pillar h3{font-family:'Instrument Serif',serif; font-style:italic; font-weight:400; font-size:25px; line-height:1.2; letter-spacing:-.01em; margin:14px 0 10px;}
-    .pillar p{font-size:14px; line-height:1.6; color:var(--soft); margin:0;}
-
-    .services{display:grid; grid-template-columns:repeat(2,1fr); gap:0 56px;}
-    .service{padding:30px 0; border-top:1px solid var(--rule); display:grid; grid-template-columns:48px 1fr; gap:20px; align-items:baseline;}
-    .service .idx{font-family:'JetBrains Mono',monospace; font-size:13px; color:var(--terra);}
-    .service h3{font-family:'Fraunces',serif; font-weight:500; font-size:21px; letter-spacing:-.01em; margin:0 0 7px; color:var(--ink);}
-    .service p{font-size:14px; line-height:1.6; color:var(--soft); margin:0;}
-
-    .exp{background:var(--ink); color:var(--paper); border-top:none;}
-    .exp .sec-head h2{color:var(--paper);}
-    .exp .sec-head p{color:var(--soft);}
-    .exp .eyebrow{color:var(--terra);}
-    .exp-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:48px;}
-    .exp-stat .big{font-family:'Fraunces',serif; font-weight:500; font-size:clamp(36px,5vw,56px); line-height:1; letter-spacing:-.02em; color:var(--paper);}
-    .exp-stat .lbl{font-size:13.5px; color:var(--soft); margin-top:12px; line-height:1.5;}
-    .exp-logos{margin-top:60px; padding-top:40px; border-top:1px solid var(--rule);}
-    .exp-logos .k{font-size:10px; letter-spacing:.22em; text-transform:uppercase; color:var(--muted); margin-bottom:22px;}
-    .exp-logos .row{display:flex; flex-wrap:wrap; gap:14px 38px; align-items:center;}
-    .exp-logos .row span{font-family:'Fraunces',serif; font-size:21px; color:var(--soft); letter-spacing:.01em;}
-
-    .contato{display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:end;}
-    .contato h2{font-family:'Instrument Serif',serif; font-style:italic; font-weight:400; font-size:clamp(30px,4.4vw,52px); line-height:1.08; letter-spacing:-.02em; margin:18px 0 0;}
-    .contato .info{display:flex; flex-direction:column; gap:18px;}
-    .contato .info .item .k{font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); margin-bottom:5px;}
-    .contato .info .item .v{font-size:16px; color:var(--ink);}
-    .contato .info .item .v.mono{font-family:'JetBrains Mono',monospace; font-size:14.5px; letter-spacing:.01em;}
-    .contato .info a.v:hover{color:var(--terra);}
-
-    .contact-form{display:flex; flex-direction:column; gap:16px; margin-top:24px;}
-    .contact-form label{font-size:10px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted); font-weight:600;}
-    .contact-form input,
-    .contact-form textarea{
-      font-family:'Inter',sans-serif; font-size:15px; color:var(--ink);
-      background:var(--paper); border:1px solid var(--rule); border-radius:8px;
-      padding:14px 16px; outline:none; transition:border-color .2s;
-    }
-    .contact-form input:focus,
-    .contact-form textarea:focus{border-color:var(--terra);}
-    .contact-form textarea{resize:vertical; min-height:120px;}
-    .contact-form .btn-primary{align-self:flex-start; border:none;}
-
-    footer.foot{padding:40px 0; border-top:1px solid var(--rule);}
-    footer.foot .wrap{display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap;}
-    footer.foot .legal{font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--muted); letter-spacing:.04em; line-height:1.6;}
-
-    @media (max-width:860px){
-      .wrap{padding:0 24px;}
-      .nav .links{display:none;}
-      .nav .links.open{display:flex; position:absolute; top:74px; left:0; right:0; flex-direction:column; background:var(--paper); border-bottom:1px solid var(--rule); padding:18px 24px; gap:18px;}
-      .nav .burger{display:flex; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:8px;}
-      .nav .burger span{width:22px; height:1.6px; background:var(--ink); display:block;}
-      .sobre{grid-template-columns:1fr; gap:36px;}
-      .pillars{grid-template-columns:1fr;}
-      .services{grid-template-columns:1fr; gap:0;}
-      .exp-grid{grid-template-columns:1fr; gap:32px;}
-      .contato{grid-template-columns:1fr; gap:36px; align-items:start;}
-      .hero-mark{display:none;}
-      section{padding:68px 0;}
-      .hero{padding:72px 0 64px;}
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
 </head>
 <body>
+<a class="skip" href="#conteudo">Skip to content</a>
 
 <!-- ===================== NAV ===================== -->
 <header class="nav">
   <div class="wrap">
-    <a href="#top" class="lockup" style="font-size:30px;" aria-label="SM6">sm<svg class="mk" width="13" height="24" viewBox="0 0 60 110" fill="none"><text x="6" y="78" font-family="'Cormorant Garamond',serif" font-size="80" font-weight="400" fill="#A24E2E">6</text><g transform="rotate(180 38 46)"><text x="14" y="60" font-family="'Cormorant Garamond',serif" font-size="80" font-weight="400" fill="#5A2A2E">6</text></g></svg></a>
-    <nav class="links" id="navlinks">
+    <a href="#topo" class="brand" aria-label="SM6 Planning &amp; Management — home">
+      <span class="wm">SM6</span>
+      <span class="sub">Planning &amp; Management</span>
+    </a>
+    <nav class="links" id="navlinks" aria-label="Main">
       <a href="#sobre">About</a>
-      <a href="#atuamos">How We Work</a>
       <a href="#servicos">Services</a>
+      <a href="#cases">Cases</a>
       <a href="#experiencia">Experience</a>
-      <a href="../" style="font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);">PT</a>
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-sun"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-moon" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-auto" style="display:none"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-      </button>
-      <a href="#contato" class="cta">Get in Touch</a>
+      <a href="../" class="lang" hreflang="pt-BR" lang="pt-BR" aria-label="Versão em português">PT</a>
+      <a href="#contato" class="cta">Schedule a discussion</a>
     </nav>
-    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
   </div>
 </header>
 
-<a id="top"></a>
+<main id="conteudo">
 
 <!-- ===================== HERO ===================== -->
-<section class="hero" style="border-top:none;">
+<section class="hero" id="topo">
   <div class="wrap">
-    <div class="hero-eyebrow eyebrow">Planning · Management</div>
-    <h1>Financial structure for companies that want to grow with <span class="accent">clarity</span>.</h1>
-    <p class="sub">Financial planning, FP&amp;A and treasury for CEOs, CFOs and business owners. Working close to operations, built on trust, with the patience of someone who measures results in years.</p>
+    <div class="eyebrow">Corporate finance boutique · São Paulo</div>
+    <!-- REVISAR (copy): suggestion merging the spec and the previous headline.
+         Spec version: "Financial Intelligence and Governance for C-Level Decisions." -->
+    <h1>Financial intelligence and governance to decide with <em>clarity</em>.</h1>
+    <p class="lead">Structured solutions in FP&amp;A, treasury and data automation to expand margins, protect liquidity and support growth and M&amp;A transactions.</p>
     <div class="actions">
-      <a href="#contato" class="btn btn-primary">Let's talk about your company →</a>
-      <a href="#atuamos" class="btn btn-ghost">How we work</a>
+      <a href="#contato" class="btn btn-primary">Schedule an executive discussion <span aria-hidden="true">→</span></a>
+      <a href="https://wa.me/5511945427919?text=Hello%2C%20I%20would%20like%20to%20schedule%20a%20discussion%20with%20SM6." class="btn btn-ghost" target="_blank" rel="noopener">Message on WhatsApp</a>
     </div>
   </div>
-  <div class="hero-mark" aria-hidden="true">
-    <svg width="340" height="500" viewBox="0 0 60 110" fill="none">
-      <text x="6" y="78" font-family="'Cormorant Garamond',serif" font-size="80" font-weight="400" fill="#A24E2E">6</text>
-      <g transform="rotate(180 38 46)"><text x="14" y="60" font-family="'Cormorant Garamond',serif" font-size="80" font-weight="400" fill="#5A2A2E">6</text></g>
-    </svg>
-  </div>
+  <svg class="hero-deco" viewBox="0 0 520 520" fill="none" aria-hidden="true">
+    <g stroke="#A6895B" stroke-width="1">
+      <circle cx="260" cy="260" r="250" opacity=".22"/>
+      <circle cx="260" cy="260" r="205" opacity=".28"/>
+      <circle cx="260" cy="260" r="160" opacity=".34"/>
+      <circle cx="260" cy="260" r="115" opacity=".40"/>
+      <line x1="10" y1="260" x2="510" y2="260" opacity=".22"/>
+      <line x1="260" y1="10" x2="260" y2="510" opacity=".22"/>
+    </g>
+  </svg>
 </section>
 
-<!-- ===================== ABOUT ===================== -->
-<section id="sobre">
+<!-- ===================== SOBRE & COMO ATUAMOS ===================== -->
+<section class="block" id="sobre">
   <div class="wrap">
-    <div class="sec-head" style="margin-bottom:42px;">
-      <div class="eyebrow muted">About SM6</div>
+    <div class="sec-head" style="margin-bottom:44px;">
+      <div class="eyebrow">About SM6</div>
     </div>
-    <div class="sobre">
-      <p class="lead">SM6 serves those who decide with the discipline of someone who understands that executive decisions demand reliable information.</p>
+    <div class="about">
+      <p class="statement">The rigor of controlling and corporate finance, combined with modern data engineering.</p>
       <div class="body">
-        <p>We work close to operations, built on trust, translating numbers into direction. Planning, analysis and treasury for those who need to look ahead — not just report what has already passed.</p>
-        <p>The "6" in the brand comes from family — the core that sustains the work. That's the symbol: two mirrored "6"s, foundation and continuity.</p>
-        <div class="sobre-quote">"Every number tells a story."</div>
+        <p>SM6 works alongside CEOs, CFOs and boards of companies that need reliable numbers to decide — on budgets, cash, margins and transactions.</p>
+        <p>Every engagement combines business judgment with tools such as Python, SQL and BI, so that information arrives fast, reconciled and auditable. We work with a small number of clients at a time, under confidentiality, and measure results by the quality of the decisions they support.</p>
+        <blockquote>“Every number tells a story.”</blockquote>
       </div>
     </div>
-  </div>
-</section>
 
-<!-- ===================== HOW WE WORK ===================== -->
-<section id="atuamos">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="eyebrow">How We Work</div>
-      <h2>Four principles that guide every delivery.</h2>
+    <div class="pillars-head" id="atuacao">
+      <div class="eyebrow">How we work</div>
+      <h3>Four pillars in every engagement.</h3>
     </div>
     <div class="pillars">
       <div class="pillar">
-        <div class="n">01</div>
-        <h3>Discretion as method.</h3>
-        <p>Good financial advice doesn't need the spotlight. Quiet work, context reading, close presence.</p>
+        <div class="n">I</div>
+        <h4>Precise diagnostics</h4>
+        <p>We measure before we recommend. Costs, margins and cash analyzed at transaction level, not on averages.</p>
       </div>
       <div class="pillar">
-        <div class="n">02</div>
-        <h3>Predictability as delivery.</h3>
-        <p>Budget, forecast and cash flow that sustain decisions. The client knows what to expect — week, month, year.</p>
+        <div class="n">II</div>
+        <h4>Governance &amp; controls</h4>
+        <p>Processes, approval limits and reconciliations that make the numbers defensible before boards, auditors and investors.</p>
       </div>
       <div class="pillar">
-        <div class="n">03</div>
-        <h3>Analysis as instinct.</h3>
-        <p>Every number tells a story. FP&amp;A, KPIs, BI — not to report, but to direct.</p>
+        <div class="n">III</div>
+        <h4>Automation &amp; scale</h4>
+        <p>Python and SQL data pipelines replace fragile spreadsheets and free the team to focus on analysis.</p>
       </div>
       <div class="pillar">
-        <div class="n">04</div>
-        <h3>Relationship as horizon.</h3>
-        <p>Long-term clients. Retention is the KPI that matters most to us.</p>
+        <div class="n">IV</div>
+        <h4>Strategic vision</h4>
+        <p>Budgeting, forecasting and modeling that steer the business — not just report on the past.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===================== SERVICES ===================== -->
-<section id="servicos">
+<!-- ===================== SERVIÇOS ===================== -->
+<section class="block" id="servicos">
   <div class="wrap">
     <div class="sec-head">
       <div class="eyebrow">Services</div>
-      <h2>What we do.</h2>
-      <p>A scope built around financial decision-making — from planning to follow-through.</p>
+      <h2>Tailored scope, from diagnosis to execution.</h2>
+      <p>Engagements designed around each company’s moment — with the same technical depth from planning to transaction.</p>
     </div>
     <div class="services">
-      <div class="service">
+      <article class="service">
         <div class="idx">01</div>
-        <div>
-          <h3>Financial &amp; budget planning</h3>
-          <p>Building and reviewing budgets, forecasts and scenarios to support strategy.</p>
-        </div>
-      </div>
-      <div class="service">
+        <h3>FP&amp;A &amp; performance</h3>
+        <p>Budget, forecast, actual vs. budget, management P&amp;L, 5-year financial modeling and executive KPIs.</p>
+        <ul><li>Budget &amp; forecast</li><li>Management P&amp;L</li><li>5-year model</li><li>KPIs</li></ul>
+      </article>
+      <article class="service">
         <div class="idx">02</div>
-        <div>
-          <h3>FP&amp;A</h3>
-          <p>Indicators, KPIs, BI and analytical insight for executive decision-making.</p>
-        </div>
-      </div>
-      <div class="service">
+        <h3>Treasury &amp; liquidity</h3>
+        <p>12-week rolling cash flow forecast, working capital management, multi-bank reconciliations and financial structuring.</p>
+        <ul><li>12-week cash flow</li><li>Working capital</li><li>Multi-bank reconciliation</li></ul>
+      </article>
+      <article class="service">
         <div class="idx">03</div>
-        <div>
-          <h3>Treasury &amp; cash flow</h3>
-          <p>Cash management, working capital and financial positioning with predictability.</p>
-        </div>
-      </div>
-      <div class="service">
+        <h3>Finance automation &amp; data (BI)</h3>
+        <p>Automated accounting ETL pipelines (Python/Parquet), SQL integration and management dashboards with audit trails.</p>
+        <ul><li>Python · Parquet</li><li>SQL</li><li>BI</li><li>Audit trail</li></ul>
+      </article>
+      <article class="service">
         <div class="idx">04</div>
-        <div>
-          <h3>Executive support</h3>
-          <p>Supporting the board and leadership in strategic decisions — CFO as a service.</p>
-        </div>
-      </div>
+        <h3>Executive support &amp; transactions (M&amp;A)</h3>
+        <p>Dedicated advisory to CEOs, CFOs and boards on restructurings, fundraising and data room preparation for sell-side due diligence.</p>
+        <ul><li>Restructuring</li><li>Fundraising</li><li>Data room</li><li>Due diligence</li></ul>
+      </article>
     </div>
+    <p class="interim"><strong>Interim management</strong> <span>For transitions, accelerated growth or transactions, SM6 can also lead the finance function on an interim basis, with a defined scope and timeline.</span></p>
   </div>
 </section>
 
-<!-- ===================== EXPERIENCE ===================== -->
-<section id="experiencia" class="exp">
+<!-- ===================== CASES ===================== -->
+<section class="block" id="cases">
   <div class="wrap">
     <div class="sec-head">
-      <div class="eyebrow">Experience</div>
-      <h2>Over 17 years turning numbers into decisions.</h2>
+      <div class="eyebrow">Selected cases</div>
+      <h2>Work that changed how decisions are made.</h2>
+      <p>Three engagements, anonymized: context, action and result.</p>
     </div>
-    <div class="exp-grid">
+
+    <div class="cases">
+
+      <article class="case">
+        <div class="preview">
+          <svg viewBox="0 0 480 290" role="img" aria-label="Illustration: indexed management P&amp;L comparing before and after the COGS review">
+            <g font-family="Inter, sans-serif" font-size="13" fill="#3A414A">
+              <text x="0" y="20" font-size="10.5" font-weight="600" letter-spacing="2" fill="#5E656F">MANAGEMENT P&amp;L</text>
+              <text x="330" y="20" font-size="10.5" font-weight="600" letter-spacing="2" fill="#5E656F" text-anchor="end">BEFORE</text>
+              <text x="470" y="20" font-size="10.5" font-weight="600" letter-spacing="2" fill="#5E656F" text-anchor="end">AFTER</text>
+              <line x1="0" y1="34" x2="480" y2="34" stroke="#0F233C"/>
+              <text x="0" y="66">Net revenue</text><text x="330" y="66" text-anchor="end">100,0</text><text x="470" y="66" text-anchor="end">100,0</text>
+              <line x1="0" y1="82" x2="480" y2="82" stroke="#E3DED4"/>
+              <text x="0" y="112">(−) COGS</text><text x="330" y="112" text-anchor="end">(62,4)</text><text x="470" y="112" text-anchor="end" fill="#0F233C" font-weight="600">(61,2)</text>
+              <line x1="0" y1="128" x2="480" y2="128" stroke="#E3DED4"/>
+              <text x="0" y="158" font-weight="600" fill="#0F233C">Gross margin</text><text x="330" y="158" text-anchor="end">37,6</text><text x="470" y="158" text-anchor="end" fill="#0F233C" font-weight="600">38,8</text>
+              <line x1="0" y1="174" x2="480" y2="174" stroke="#E3DED4"/>
+              <text x="0" y="204">(−) Operating expenses</text><text x="330" y="204" text-anchor="end">(24,0)</text><text x="470" y="204" text-anchor="end">(24,0)</text>
+              <rect x="0" y="222" width="480" height="48" fill="#0F233C"/>
+              <text x="16" y="252" font-weight="700" fill="#FFFFFF" letter-spacing="1">EBITDA</text>
+              <text x="330" y="252" text-anchor="end" fill="#C9D1DC">13,6</text>
+              <text x="470" y="252" text-anchor="end" fill="#C2A878" font-weight="700">14,8 ▲</text>
+            </g>
+          </svg>
+          <div class="cap">Illustrative · indexed values (revenue = 100)</div>
+        </div>
+        <div class="content">
+          <div class="num">Case 01</div>
+          <h3>Governance, COGS review and EBITDA expansion</h3>
+          <dl>
+            <div><dt>Context</dt><dd>Large multi-business operation facing distortions in the allocation of production costs (COGS) across units.</dd></div>
+            <div><dt>Action</dt><dd>Granular cost diagnostics and cross-functional alignment across Procurement, Accounting and product teams to correct allocation criteria.</dd></div>
+            <div><dt>Result</dt><dd class="result">One-off <strong>BRL 6M EBITDA uplift</strong> and business-unit margins that now reflect the true economics of each line.</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <!-- REVISAR (metric): replace "10%" with days if more compelling (e.g. "close from D+12 to D+7"). -->
+      <article class="case">
+        <div class="preview">
+          <svg viewBox="0 0 480 290" role="img" aria-label="Illustration: data pipeline flow from general ledgers to BI dashboards">
+            <defs><marker id="ar1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#A6895B"/></marker></defs>
+            <g font-family="Inter, sans-serif" font-size="12.5" text-anchor="middle">
+              <g fill="#FFFFFF" stroke="#0F233C">
+                <rect x="0" y="30" width="136" height="64"/><rect x="172" y="30" width="136" height="64"/><rect x="344" y="30" width="136" height="64"/>
+              </g>
+              <rect x="344" y="196" width="136" height="64" fill="#FFFFFF" stroke="#A6895B" stroke-width="1.5"/>
+              <rect x="172" y="196" width="136" height="64" fill="#FFFFFF" stroke="#0F233C"/>
+              <rect x="0" y="196" width="136" height="64" fill="#0F233C"/>
+              <g fill="#0F233C" font-weight="600">
+                <text x="68" y="59">General</text><text x="68" y="77" font-weight="400" fill="#3A414A">ledgers</text>
+                <text x="240" y="59">ETL Python</text><text x="240" y="77" font-weight="400" fill="#3A414A">transformation</text>
+                <text x="412" y="59">Parquet</text><text x="412" y="77" font-weight="400" fill="#3A414A">data layer</text>
+                <text x="412" y="225">Validation ✓</text><text x="412" y="243" font-weight="400" fill="#3A414A">balances · audit</text>
+                <text x="240" y="225">Trial bal. · P&amp;L</text><text x="240" y="243" font-weight="400" fill="#3A414A">reconciled</text>
+                <text x="68" y="225" fill="#FFFFFF">Dashboards</text><text x="68" y="243" font-weight="400" fill="#C9D1DC">management BI</text>
+              </g>
+              <g stroke="#A6895B" stroke-width="1.5" fill="none" marker-end="url(#ar1)">
+                <line x1="138" y1="62" x2="168" y2="62"/><line x1="310" y1="62" x2="340" y2="62"/>
+                <line x1="412" y1="96" x2="412" y2="192"/>
+                <line x1="342" y1="228" x2="312" y2="228"/><line x1="170" y1="228" x2="140" y2="228"/>
+              </g>
+            </g>
+          </svg>
+          <div class="cap">Illustrative · pipeline architecture</div>
+        </div>
+        <div class="content">
+          <div class="num">Case 02</div>
+          <h3>Accounting automation, ETL pipeline and management BI</h3>
+          <dl>
+            <div><dt>Context</dt><dd>Outsourced accounting close and manual general ledger consolidation, prone to rework and KPI reporting delays.</dd></div>
+            <div><dt>Action</dt><dd>Engineered an automated ETL pipeline (Python/Parquet) that turns general ledgers into reconciled trial balance and P&amp;L datasets, with audit trails and balance validation.</dd></div>
+            <div><dt>Result</dt><dd class="result">Automated BI data feeds with no manual consolidation and a <strong>10% reduction in monthly close cycle time</strong>.</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="preview">
+          <svg viewBox="0 0 480 290" role="img" aria-label="Illustration: 12-week rolling cash flow forecast">
+            <g font-family="Inter, sans-serif" font-size="10.5" fill="#5E656F">
+              <text x="0" y="16" font-weight="600" letter-spacing="2">CASH · 12 WEEKS</text>
+              <g transform="translate(0,24)">
+                <rect x="240" y="0" width="10" height="10" fill="#0F233C"/><text x="256" y="9">Actual</text>
+                <rect x="330" y="0" width="10" height="10" fill="none" stroke="#A6895B" stroke-width="1.5"/><text x="346" y="9">Forecast</text>
+                <line x1="410" y1="5" x2="426" y2="5" stroke="#86693D" stroke-dasharray="3 3"/><text x="432" y="9">Minimum</text>
+              </g>
+              <line x1="0" y1="250" x2="480" y2="250" stroke="#0F233C"/>
+              <g fill="#0F233C">
+                <rect x="8" y="150" width="26" height="100"/><rect x="48" y="132" width="26" height="118"/><rect x="88" y="160" width="26" height="90"/><rect x="128" y="120" width="26" height="130"/>
+              </g>
+              <g fill="#FAF9F6" stroke="#A6895B" stroke-width="1.5">
+                <rect x="168" y="138" width="26" height="112"/><rect x="208" y="170" width="26" height="80"/><rect x="248" y="150" width="26" height="100"/><rect x="288" y="112" width="26" height="138"/>
+                <rect x="328" y="128" width="26" height="122"/><rect x="368" y="98" width="26" height="152"/><rect x="408" y="118" width="26" height="132"/><rect x="448" y="90" width="26" height="160"/>
+              </g>
+              <line x1="0" y1="190" x2="480" y2="190" stroke="#86693D" stroke-dasharray="4 4"/>
+              <g text-anchor="middle">
+                <text x="21" y="270">S1</text><text x="61" y="270">S2</text><text x="101" y="270">S3</text><text x="141" y="270">S4</text>
+                <text x="181" y="270">S5</text><text x="221" y="270">S6</text><text x="261" y="270">S7</text><text x="301" y="270">S8</text>
+                <text x="341" y="270">S9</text><text x="381" y="270">S10</text><text x="421" y="270">S11</text><text x="461" y="270">S12</text>
+              </g>
+            </g>
+          </svg>
+          <div class="cap">Illustrative · 12-week rolling horizon</div>
+        </div>
+        <div class="content">
+          <div class="num">Case 03</div>
+          <h3>Short-term liquidity and due diligence (sell-side M&amp;A)</h3>
+          <dl>
+            <div><dt>Context</dt><dd>Company undergoing a sale process, requiring strict cash visibility and financial documentation readiness for the transaction.</dd></div>
+            <div><dt>Action</dt><dd>Implemented a 12-week rolling cash flow forecast and structured end-to-end processes, the data room and financial validation alongside advisors and buyers.</dd></div>
+            <div><dt>Result</dt><dd class="result">Week-by-week liquidity visibility throughout the process and <strong>transaction financials validated</strong> by advisors and buyers in due diligence.</dd></div>
+          </dl>
+        </div>
+      </article>
+    </div>
+
+    <p class="cases-note">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#A6895B" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+      <span>Interactive dashboards and full dynamic models are presented in executive meetings, under confidentiality. The previews above are illustrative and contain no client data.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ===================== EXPERIÊNCIA ===================== -->
+<section class="block exp" id="experiencia">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Experience &amp; credentials</div>
+      <h2>15+ years turning numbers into decisions.</h2>
+    </div>
+    <div class="exp-stats">
       <div class="exp-stat">
-        <div class="big">17+</div>
-        <div class="lbl">years in financial planning and FP&amp;A.</div>
+        <div class="big">15+</div>
+        <div class="lbl">years of experience in corporate finance, FP&amp;A, business controlling and treasury.</div>
       </div>
       <div class="exp-stat">
-        <div class="big">FP&amp;A</div>
-        <div class="lbl">treasury, budgeting and financial intelligence as core expertise.</div>
+        <div class="big">M&amp;A</div>
+        <div class="lbl">sell-side transaction, data room and due diligence experience.</div>
       </div>
       <div class="exp-stat">
         <div class="big">MBA</div>
-        <div class="lbl">Saint Paul · Economics FAAP / UNINOVE.</div>
+        <div class="lbl">Executive MBA in Finance — Saint Paul Business School.</div>
       </div>
     </div>
-    <div class="exp-logos">
-      <div class="k">Career Track</div>
-      <div class="row">
-        <span>Editora Globo</span>
-        <span>ELLE Brasil</span>
-        <span>Saint Paul</span>
-        <span>GarantiaBR</span>
+
+    <div class="exp-cols">
+      <div>
+        <h3>Executive track record</h3>
+        <ul class="exp-list">
+          <li><div class="t">GarantiaBR</div></li>
+          <li><div class="t">Saint Paul Escola de Negócios</div></li>
+          <li><div class="t">ELLE Brasil</div></li>
+          <li><div class="t">Editora Globo</div><div class="d">Shared operation with Condé Nast Brasil</div></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Academic &amp; executive education</h3>
+        <ul class="exp-list">
+          <li><div class="t">Executive MBA in Finance</div><div class="d">Saint Paul Escola de Negócios · 2024 – 2025</div></li>
+          <!-- REVISAR: use the official B3 program/certification name, if any. -->
+          <li><div class="t">Capital Markets Practical Program</div><div class="d">B3 — Brasil, Bolsa, Balcão · 2020 – 2021</div></li>
+          <li><div class="t">Bachelor’s Degree in Economics</div><div class="d">Universidade Nove de Julho (UNINOVE) · 2006 – 2011</div></li>
+          <!-- REVISAR (suggestion): item omitted. To restore, uncomment:
+          <li><div class="t">Introduction to Economics</div><div class="d">Fundação Armando Álvares Penteado (FAAP) · 1999 – 2000</div></li>
+          -->
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===================== CONTACT ===================== -->
-<section id="contato">
+<!-- ===================== CONTATO ===================== -->
+<section class="block" id="contato" style="border-top:none;">
   <div class="wrap">
-    <div class="contato">
+    <div class="contact">
       <div>
         <div class="eyebrow">Contact</div>
-        <h2>Let's discuss the financial health of your company.</h2>
+        <h2>Let’s discuss where your company stands financially.</h2>
+        <p class="intro">An initial, no-commitment conversation to understand your context and assess whether SM6 is the right partner.</p>
+        <div class="channels">
+          <div>
+            <div class="k">E-mail</div>
+            <!-- REVISAR: consider a domain e-mail (e.g. contato@seudominio.com.br). -->
+            <a class="v" href="mailto:r5menezes@live.com">r5menezes@live.com</a>
+          </div>
+          <div>
+            <div class="k">Phone · WhatsApp</div>
+            <a class="v" href="https://wa.me/5511945427919" target="_blank" rel="noopener">+55 11 94542-7919</a>
+          </div>
+          <div>
+            <div class="k">Location</div>
+            <div class="v">São Paulo · Brazil</div>
+          </div>
+        </div>
       </div>
-      <div class="info">
-        <div class="item">
-          <div class="k">E-mail</div>
-          <a class="v mono" href="mailto:r5menezes@live.com">r5menezes@live.com</a>
+
+      <form class="form" action="https://formsubmit.co/r5menezes@live.com" method="POST">
+        <input type="hidden" name="_subject" value="New contact from SM6 website (EN)">
+        <input type="hidden" name="_next" value="https://r5menezes.github.io/sm6-site/en/thank-you.html">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="nome" autocomplete="name" required>
         </div>
-        <div class="item">
-          <div class="k">Phone</div>
-          <a class="v mono" href="tel:+5511945427919">+55 11 94542-7919</a>
+        <div class="field">
+          <label for="company">Company</label>
+          <input type="text" id="company" name="empresa" autocomplete="organization">
         </div>
-        <div class="item">
-          <div class="k">Location</div>
-          <div class="v">São Paulo · Brazil</div>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
         </div>
-        <form class="contact-form" action="https://formsubmit.co/r5menezes@live.com" method="POST">
-          <input type="hidden" name="_subject" value="New contact from SM6 website (EN)">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_next" value="https://sm6g.com.br/en/thank-you.html">
-          <div>
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Your name" required>
-          </div>
-          <div>
-            <label for="email">E-mail</label>
-            <input type="email" id="email" name="email" placeholder="you@company.com" required>
-          </div>
-          <div>
-            <label for="message">Message</label>
-            <textarea id="message" name="message" placeholder="How can we help?" required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary">Send message →</button>
-        </form>
-      </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="mensagem" placeholder="Briefly describe your company’s context." required></textarea>
+        </div>
+        <p class="privacy">Your information is used solely to respond to your inquiry and is not shared with third parties (Brazilian LGPD).</p>
+        <button type="submit" class="btn btn-primary">Send message <span aria-hidden="true">→</span></button>
+      </form>
     </div>
   </div>
 </section>
+
+</main>
 
 <!-- ===================== FOOTER ===================== -->
 <footer class="foot">
   <div class="wrap">
-    <a href="#top" class="lockup" style="font-size:26px;" aria-label="SM6">sm<svg class="mk" width="11" height="21" viewBox="0 0 60 110" fill="none"><text x="6" y="78" font-family="'Cormorant Garamond',serif" font-size="80" font-weight="400" fill="#A24E2E">6</text><g transform="rotate(180 38 46)"><text x="14" y="60" font-family="'Cormorant Garamond',serif" font-size="80" font-weight="400" fill="#5A2A2E">6</text></g></svg></a>
-    <div class="legal">SM6 FINANCIAL PLANNING &amp; MANAGEMENT · SÃO PAULO · BRAZIL · © 2026</div>
+    <a href="#topo" class="brand on-navy" aria-label="SM6 — back to top">
+      <span class="wm">SM6</span>
+      <span class="sub">Planning &amp; Management</span>
+    </a>
+    <div class="legal">São Paulo · Brazil<br>© 2026 SM6 Planning &amp; Management</div>
   </div>
 </footer>
 
 <script>
-  var burger = document.getElementById('burger');
-  var links = document.getElementById('navlinks');
-  burger.addEventListener('click', function(){ links.classList.toggle('open'); });
-  links.addEventListener('click', function(e){ if(e.target.tagName==='A') links.classList.remove('open'); });
-
-  /* ---------- Theme Toggle ---------- */
   (function(){
-    var toggle = document.getElementById('themeToggle');
-    var sun = toggle.querySelector('.icon-sun');
-    var moon = toggle.querySelector('.icon-moon');
-    var auto = toggle.querySelector('.icon-auto');
-    var html = document.documentElement;
-    var modes = ['light','dark','system'];
-    var idx = 0;
-
-    function apply(mode){
-      if(mode==='light'){
-        html.setAttribute('data-theme','light');
-        sun.style.display=''; moon.style.display='none'; auto.style.display='none';
-      }else if(mode==='dark'){
-        html.setAttribute('data-theme','dark');
-        sun.style.display='none'; moon.style.display=''; auto.style.display='none';
-      }else{
-        html.removeAttribute('data-theme');
-        sun.style.display='none'; moon.style.display='none'; auto.style.display='';
-      }
+    var burger = document.getElementById('burger');
+    var links = document.getElementById('navlinks');
+    function set(open){
+      links.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
     }
-
-    var saved = localStorage.getItem('sm6-theme') || 'system';
-    idx = modes.indexOf(saved);
-    if(idx===-1) idx=2;
-    apply(modes[idx]);
-
-    toggle.addEventListener('click', function(){
-      idx = (idx+1) % modes.length;
-      localStorage.setItem('sm6-theme', modes[idx]);
-      apply(modes[idx]);
-    });
+    burger.addEventListener('click', function(){ set(!links.classList.contains('open')); });
+    links.addEventListener('click', function(e){ if(e.target.closest('a')) set(false); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape') set(false); });
   })();
 </script>
-
 </body>
 </html>

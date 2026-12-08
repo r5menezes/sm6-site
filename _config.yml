@@ -1,0 +1,11 @@
+# Configuração do Jekyll (GitHub Pages).
+# Arquivos internos que NÃO devem ser servidos como páginas do site.
+# Atenção: o repositório é público — estes arquivos continuam visíveis no GitHub.
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - _brand
+  - v3/content
+  - v3/src
+  - v3/build.py
+  - v3/_PROPOSTA-V3.md
