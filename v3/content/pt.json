@@ -36,6 +36,7 @@
     ],
     "lang_label": "EN",
     "lang_aria": "English version",
+    "theme_aria": "Alternar modo escuro",
     "cta": "Agendar uma conversa",
     "home_aria": "SM6 Planejamento e Gestão, início",
     "top_aria": "Voltar ao topo"
@@ -334,27 +335,31 @@
     "title": "O mesmo rigor, aplicado a produtos próprios.",
     "intro": "Em paralelo ao trabalho com clientes, Ricardo Menezes desenvolve produtos próprios. Neles, testa na prática o que depois leva para as finanças das empresas: automação, dados e agentes de IA, sempre com supervisão humana.",
     "link_label": "Ligação com finanças",
+    "more_label": "Também em andamento",
     "items": [
       {
         "status": "Em desenvolvimento · núcleo testado",
         "name": "BPI",
         "tagline": "Agentes de IA para rotinas de pequenas e médias empresas",
         "text": "Agentes de IA que coletam dados, fazem os cálculos e redigem os relatórios da operação, começando pelo relatório semanal da equipe. Nada sai sem aprovação do gestor, tudo fica registrado e os números são calculados em código, nunca pelo modelo de IA.",
-        "link": "controles, trilha de auditoria e reporte executivo."
+        "link": "controles, trilha de auditoria e reporte executivo.",
+        "thumb": "agents"
       },
       {
         "status": "Em estudo · validação com editoras",
         "name": "Acerto",
         "tagline": "Gestão da consignação editorial",
         "text": "Sistema para editoras e pontos de venda controlarem livros e revistas em consignação: remessas, vendas, devoluções e acertos. Os dois lados veem o mesmo número, e a nota fiscal de consignação sai correta.",
-        "link": "conciliação, ciclo de caixa e recebíveis."
+        "link": "conciliação, ciclo de caixa e recebíveis.",
+        "thumb": "consign"
       },
       {
         "status": "Protótipo · primeira edição em teste",
         "name": "Radar Luxo",
         "tagline": "Mercado de luxo internacional, com contexto para o Brasil",
         "text": "Briefing editorial sobre lançamentos e movimentos do mercado de luxo internacional, com o contexto que o leitor brasileiro precisa: preço, câmbio, importação e disponibilidade. Monitoramento apoiado por agentes de IA, curadoria humana.",
-        "link": "formação de preço: câmbio, impostos de importação e margem."
+        "link": "formação de preço: câmbio, impostos de importação e margem.",
+        "thumb": "radar"
       }
     ],
     "note": "Produtos em fase inicial, desenvolvidos em paralelo. O trabalho com clientes vem primeiro.",

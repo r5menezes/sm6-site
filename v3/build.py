@@ -178,6 +178,39 @@ def svg_bars(L: dict) -> str:
 PREVIEWS = {"pnl": svg_pnl, "pipeline": svg_pipeline, "cash": svg_cash, "bars": svg_bars}
 
 
+# miniaturas esquemáticas do Laboratório (sem texto, para servir aos dois idiomas)
+def thumb_agents() -> str:
+    lines = "".join(f'<line x1="58" y1="{y}" x2="128" y2="80"/>' for y in (36, 80, 124))
+    nodes = "".join(f'<circle cx="46" cy="{y}" r="12" fill="#FFFFFF"/>' for y in (36, 80, 124))
+    doc = "".join(f'<line x1="146" y1="{y}" x2="{w}" y2="{y}" stroke="{MUTED}" stroke-width="3"/>' for y, w in ((62, 186), (74, 196), (86, 180), (98, 192)))
+    return f'''<svg viewBox="0 0 240 160" aria-hidden="true"><g stroke="{NAVY}" stroke-width="1.6" fill="none">{lines}{nodes}
+<rect x="132" y="44" width="76" height="72" fill="#FFFFFF"/></g>{doc}
+<circle cx="206" cy="116" r="15" fill="{BRONZE}"/><path d="M199 116l5 5 9-10" stroke="#FFFFFF" stroke-width="2.4" fill="none"/></svg>'''
+
+
+def thumb_consign() -> str:
+    books = "".join(f'<rect x="{x}" y="{y}" width="40" height="9" fill="{c}"/>' for x, y, c in ((30, 92, NAVY), (34, 81, MUTED), (28, 70, NAVY), (33, 59, MUTED)))
+    return f'''<svg viewBox="0 0 240 160" aria-hidden="true">
+<defs><marker id="ta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="{NAVY}"/></marker>
+<marker id="tb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="{BRONZE}"/></marker></defs>
+{books}<line x1="22" y1="102" x2="80" y2="102" stroke="{NAVY}" stroke-width="1.6"/>
+<g fill="none" stroke="{NAVY}" stroke-width="1.6"><rect x="164" y="56" width="52" height="46" fill="#FFFFFF"/><path d="M160 56l8-16h44l8 16"/><line x1="184" y1="102" x2="184" y2="80"/><line x1="196" y1="102" x2="196" y2="80"/></g>
+<line x1="88" y1="66" x2="152" y2="66" stroke="{NAVY}" stroke-width="1.6" marker-end="url(#ta)"/>
+<line x1="152" y1="92" x2="88" y2="92" stroke="{BRONZE}" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#tb)"/>
+<g stroke="{MUTED}" stroke-width="3"><line x1="40" y1="128" x2="200" y2="128"/></g><circle cx="120" cy="128" r="6" fill="{BRONZE}"/></svg>'''
+
+
+def thumb_radar() -> str:
+    rings = "".join(f'<circle cx="120" cy="80" r="{r}"/>' for r in (22, 44, 66))
+    dots = "".join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}"/>' for x, y, r, c in ((150, 52, 5, BRONZE), (92, 104, 4, NAVY), (164, 96, 4, NAVY), (104, 46, 3, MUTED)))
+    return f'''<svg viewBox="0 0 240 160" aria-hidden="true"><path d="M120 80L120 14A66 66 0 0 1 177 47Z" fill="{BRONZE}" fill-opacity=".22"/>
+<g fill="none" stroke="{NAVY}" stroke-width="1.4">{rings}<line x1="54" y1="80" x2="186" y2="80" stroke-opacity=".35"/><line x1="120" y1="14" x2="120" y2="146" stroke-opacity=".35"/></g>
+<line x1="120" y1="80" x2="177" y2="47" stroke="{BRONZE}" stroke-width="1.8"/>{dots}</svg>'''
+
+
+THUMBS = {"agents": thumb_agents, "consign": thumb_consign, "radar": thumb_radar}
+
+
 # ---------------------------------------------------------------- page parts
 def head(S, C, *, title, description, prefix, canonical, alternates, noindex, og_image, og_title, og_desc):
     robots = "noindex, nofollow" if noindex else "index, follow"
@@ -191,6 +224,8 @@ def head(S, C, *, title, description, prefix, canonical, alternates, noindex, og
   <meta name="description" content="{a(description)}">
   <meta name="robots" content="{robots}">
   <meta name="theme-color" content="{NAVY}">
+  <meta name="color-scheme" content="light dark">
+  <script>try{{var m=localStorage.getItem("sm6-theme");if(m==="dark"||m==="light")document.documentElement.setAttribute("data-theme",m);}}catch(e){{}}</script>
   <link rel="canonical" href="{canonical}">
 {alt}
   <meta property="og:type" content="website">
@@ -253,6 +288,10 @@ def render_home(S, C, *, prefix, url, other_url, other_lang):
       <a href="{other_lang}" class="lang" hreflang="{other_hl}" lang="{other_hl}" aria-label="{a(U["lang_aria"])}">{t(U["lang_label"])}</a>
       <a href="#contato" class="cta">{t(U["cta"])}</a>
     </nav>
+    <button class="theme-toggle" id="theme" type="button" aria-label="{a(U["theme_aria"])}" aria-pressed="false">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg>
+    </button>
     <button class="burger" id="burger" aria-label="{a(U["menu_open"])}" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -370,15 +409,32 @@ def render_home(S, C, *, prefix, url, other_url, other_lang):
     # 06 ventures (projetos próprios em andamento) — opcional
     V = C.get("ventures")
     if V:
-        cards = "".join(f'''
-        <article class="venture">
-          <p class="v-status">{t(v["status"])}</p>
-          <h3>{t(v["name"])}</h3>
-          <p class="v-tag">{t(v["tagline"])}</p>
-          <p>{t(v["text"])}</p>
-          <p class="v-link"><span>{t(V["link_label"])}:</span> {t(v["link"])}</p>
-        </article>''' for v in V["items"])
-        out.append(sec_open(V, "projetos") + f'\n      <p class="intro">{t(V["intro"])}</p>\n      <div class="ventures">{cards}\n      </div>\n      <p class="note">{t(V["note"])}</p>' + sec_close)
+        items = V["items"]
+        feat, rest = items[0], items[1:]
+        thumb = lambda v: THUMBS[v["thumb"]]() if v.get("thumb") in THUMBS else ""
+        featured = f'''
+      <article class="lab-feat">
+        <figure class="lab-thumb">{thumb(feat)}</figure>
+        <div class="lab-body">
+          <p class="lab-status">{t(feat["status"])}</p>
+          <h3>{t(feat["name"])}</h3>
+          <p class="lab-tag">{t(feat["tagline"])}</p>
+          <p>{t(feat["text"])}</p>
+          <p class="lab-link"><span>{t(V["link_label"])}:</span> {t(feat["link"])}</p>
+        </div>
+      </article>'''
+        rows = "".join(f'''
+        <li class="lab-row">
+          <figure class="lab-thumb sm">{thumb(v)}</figure>
+          <div class="lab-body">
+            <h3>{t(v["name"])} <span class="lab-tag">· {t(v["tagline"])}</span></h3>
+            <p>{t(v["text"])}</p>
+            <p class="lab-link"><span>{t(V["link_label"])}:</span> {t(v["link"])}</p>
+          </div>
+          <p class="lab-status">{t(v["status"])}</p>
+        </li>''' for v in rest)
+        more = f'\n      <h3 class="mini lab-more">{t(V["more_label"])}</h3>\n      <ul class="lab-list">{rows}\n      </ul>' if rest else ""
+        out.append(sec_open(V, "projetos") + f'\n      <p class="intro">{t(V["intro"])}</p>{featured}{more}\n      <p class="note">{t(V["note"])}</p>' + sec_close)
 
     # 07 faq
     F = C["faq"]
@@ -435,6 +491,12 @@ def render_home(S, C, *, prefix, url, other_url, other_lang):
   b.addEventListener('click',function(){set(!l.classList.contains('open'));});
   l.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
+  var r=document.documentElement, tb=document.getElementById('theme'), mq=window.matchMedia('(prefers-color-scheme: dark)');
+  function cur(){return r.getAttribute('data-theme')||(mq.matches?'dark':'light');}
+  function sync(){tb.setAttribute('aria-pressed',cur()==='dark'?'true':'false');}
+  tb.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('sm6-theme',n);}catch(e){}sync();});
+  if(mq.addEventListener)mq.addEventListener('change',sync);
+  sync();
 })();
 </script>
 </body>

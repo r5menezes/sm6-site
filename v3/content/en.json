@@ -36,6 +36,7 @@
     ],
     "lang_label": "PT",
     "lang_aria": "Versão em português",
+    "theme_aria": "Toggle dark mode",
     "cta": "Book a call",
     "home_aria": "SM6 Planning & Management, home",
     "top_aria": "Back to top"
@@ -326,27 +327,31 @@
     "title": "The same rigor, applied to his own products.",
     "intro": "Alongside client work, Ricardo Menezes builds his own products. They double as a testing ground for what he brings to client finance teams: automation, data and AI agents, always with a human in the loop.",
     "link_label": "Finance connection",
+    "more_label": "Also in progress",
     "items": [
       {
         "status": "In development · core tested",
         "name": "BPI",
         "tagline": "AI agents for small and mid-sized company routines",
         "text": "AI agents that gather data, run the calculations and draft operational reports, starting with the team’s weekly report. Nothing goes out without the manager’s approval, everything is logged, and numbers are calculated in code, never by the AI model.",
-        "link": "controls, audit trail and executive reporting."
+        "link": "controls, audit trail and executive reporting.",
+        "thumb": "agents"
       },
       {
         "status": "In research · validating with publishers",
         "name": "Acerto",
         "tagline": "Managing publishing consignment",
         "text": "A system for publishers and points of sale to manage books and magazines on consignment: shipments, sales, returns and settlements. Both sides see the same numbers, and Brazil’s consignment tax invoices are issued correctly.",
-        "link": "reconciliation, cash cycle and receivables."
+        "link": "reconciliation, cash cycle and receivables.",
+        "thumb": "consign"
       },
       {
         "status": "Prototype · first issue in testing",
         "name": "Radar Luxo",
         "tagline": "The international luxury market, with context for Brazil",
         "text": "An editorial briefing on launches and moves in the international luxury market, with the context Brazilian readers need: price, exchange rate, import costs and availability. AI-assisted monitoring, human curation.",
-        "link": "pricing: FX, import duties and margin."
+        "link": "pricing: FX, import duties and margin.",
+        "thumb": "radar"
       }
     ],
     "note": "Early-stage products, built on the side. Client work comes first."
