@@ -208,8 +208,17 @@ body.simple{min-height:100vh; display:flex; align-items:center; justify-content:
 .venture .v-link{padding-top:18px; border-top:1px solid var(--rule); font-size:13px; color:var(--navy);}
 .venture .v-link span{color:var(--muted); font-weight:600;}
 .venture .v-tag + p{margin-bottom:18px;}
+/* CTA após os cases e contato direto (formulário oculto) */
+.cases-cta{margin-top:22px;}
+.btn-line{border-color:var(--navy); color:var(--navy);} .btn-line:hover{background:var(--navy); color:var(--white);}
+.direct{display:flex; flex-wrap:wrap; gap:12px; margin-top:36px;}
+.contact-grid.no-form{grid-template-columns:minmax(0,1fr); max-width:680px;}
+.alt-lang{margin-top:10px; font-size:14px; color:var(--muted);} .alt-lang a{color:var(--navy); border-bottom:1px solid var(--rule);}
+
 @media (max-width:1080px){.ventures{grid-template-columns:1fr 1fr;} .venture:last-child:nth-child(odd){grid-column:1/-1;}}
-@media (max-width:600px){.ventures{grid-template-columns:1fr;}}
+@media (max-width:600px){
+  .case-fig svg text.sub{font-size:13.5px;}
+  .direct .btn{width:100%; justify-content:center;}.ventures{grid-template-columns:1fr;}}
 
 @media (max-width:1080px){
   .nav .links{gap:18px;}
@@ -230,7 +239,10 @@ body.simple{min-height:100vh; display:flex; align-items:center; justify-content:
 @media (max-width:860px){
   .wrap{padding:0 22px;}
   .burger{display:flex; flex-direction:column; gap:5px; background:none; border:none; padding:10px; margin-right:-10px; cursor:pointer;}
-  .burger span{width:22px; height:1.5px; background:var(--navy);}
+  .burger span{width:22px; height:1.5px; background:var(--navy); transition:transform .2s, opacity .2s;}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
   .nav .links{display:none;}
   .nav .links.open{display:flex; position:absolute; top:var(--nav-h); left:0; right:0; flex-direction:column; align-items:flex-start;
     gap:18px; padding:22px; background:var(--paper); border-bottom:1px solid var(--rule);}

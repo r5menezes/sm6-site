@@ -37,7 +37,7 @@
     "lang_label": "PT",
     "lang_aria": "Versão em português",
     "cta": "Book a call",
-    "home_aria": "SM6 Planning & Management — home",
+    "home_aria": "SM6 Planning & Management, home",
     "top_aria": "Back to top"
   },
   "hero": {
@@ -50,7 +50,7 @@
     "summary": [
       {
         "k": "For",
-        "v": "Companies in growth, restructuring or transaction phases — from lean operations to multi-unit groups."
+        "v": "Companies in growth, restructuring or transaction phases, from lean operations to multi-unit groups."
       },
       {
         "k": "Delivers",
@@ -70,7 +70,7 @@
     "num": "01",
     "eyebrow": "When to call us",
     "title": "Six situations where we usually get the call.",
-    "intro": "If any of them sounds familiar, it’s worth a conversation.",
+    "intro": "If any of them sounds familiar, a 30–60 minute call is enough to tell whether we can help.",
     "front_label": "Practice",
     "items": [
       {
@@ -86,7 +86,7 @@
       {
         "title": "The close runs late and KPIs arrive stale.",
         "text": "Manual consolidation, rework and numbers that arrive after the decision was made.",
-        "front": "Automation & data"
+        "front": "Finance automation & data"
       },
       {
         "title": "Margins don’t match what operations sees.",
@@ -96,12 +96,12 @@
       {
         "title": "A sale, fundraising or due diligence is ahead.",
         "text": "Buyers and investors will test every number. Better to have them ready beforehand.",
-        "front": "Transactions (M&A)"
+        "front": "Executive support & transactions"
       },
       {
-        "title": "The CFO seat is empty — or overloaded.",
+        "title": "The CFO or executive support role is empty or overloaded.",
         "text": "A transition, accelerated growth or a project that doesn’t fit the team’s routine.",
-        "front": "Interim management"
+        "front": "Executive support & transactions"
       }
     ]
   },
@@ -109,7 +109,7 @@
     "num": "02",
     "eyebrow": "Services",
     "title": "Four practices, the same rigor.",
-    "intro": "Every engagement combines business judgment with data tools — Python, SQL and BI — so information arrives fast, reconciled and auditable.",
+    "intro": "Every engagement combines business judgment with data tools (Python, SQL and BI) so information arrives fast, reconciled and auditable.",
     "cols": [
       "Practice",
       "What we do",
@@ -166,12 +166,12 @@
       {
         "title": "Executive call",
         "time": "30–60 min · free",
-        "text": "We understand your context and timing, and assess together whether SM6 is the right partner. If it isn’t, we’ll say so."
+        "text": "We learn about your situation and timing, and decide together whether SM6 is the right fit. If it isn’t, we’ll say so."
       },
       {
         "title": "Diagnostic",
         "time": "3–6 weeks",
-        "text": "A review of numbers, processes and systems. You receive a report with priorities, estimated impact and a proposed scope. If you accept the proposal, the diagnostic is included in the monthly fee."
+        "text": "A review of numbers, processes and systems. You receive a report with priorities, estimated impact and a proposed scope. If you accept the proposal, the diagnostic is included in the engagement fee; if not, there is no charge."
       },
       {
         "title": "Execution",
@@ -252,37 +252,37 @@
       {
         "metric": "12 weeks",
         "metric_label": "of cash visibility during the sale",
-        "title": "Liquidity and due diligence in a sell‑side process",
-        "context": "Company in a sale process with no short‑term cash visibility and scattered documentation.",
+        "title": "Liquidity and due diligence in a transaction",
+        "context": "Operation in a transaction process with no short‑term cash visibility and scattered documentation.",
         "action": "12-week rolling cash flow forecast, data room structuring and financial validation alongside advisors and buyers.",
         "result": "Week-by-week liquidity predictability throughout the process and transaction financials validated in due diligence.",
         "preview": "cash"
       },
       {
-        "metric": "−6%",
-        "metric_label": "in annual operating costs",
-        "title": "Finance function built from scratch and the close cut from 15 to 5 days",
-        "context": "Operation with no formal finance function, a manual close and no central expense control.",
-        "action": "Finance function set up (budgeting, treasury, expense control), automated reconciliations and close, and supplier contract renegotiation.",
+        "metric": "D+5",
+        "metric_label": "monthly close (down from D+15)",
+        "title": "Finance function reorganized, with a 5‑day close",
+        "context": "Operation with no formalized finance processes, a manual close and no central expense control.",
+        "action": "Finance function reorganized (budgeting, treasury, expense control), automated reconciliations and close, and supplier contract renegotiation.",
         "result": "Annual operating costs down 6% and the monthly close cut from 15 to 5 days.",
         "preview": "bars"
       }
     ],
-    "note": "Full dashboards and models are presented in meetings, under a confidentiality agreement."
+    "note": "Want to see the full dashboards and models? We walk through them in a meeting, under a confidentiality agreement."
   },
   "about": {
     "num": "05",
     "eyebrow": "Who leads",
-    "title": "Direct access to the person who signs the work.",
+    "title": "You work directly with the person accountable for the result.",
     "role": "Founder",
     "bio": [
-      "Finance executive with 15+ years in FP&A, business controlling and treasury — from analyst to strategic planning manager, leading teams of up to 30 people. Has advised senior management, boards and investors on budgeting, the close, external audits and M&A processes (sell‑side and fundraising).",
-      "Since 2020, through SM6, he takes on projects and interim finance leadership roles, giving companies in growth or transition what usually exists only inside large organizations: controlling rigor, business judgment and data automation in one person. He has reported to headquarters and partners abroad (United Kingdom and France) and works in Portuguese and English."
+      "Finance executive with 15+ years in FP&A, business controlling and treasury. He rose from analyst to strategic planning manager and has led teams of up to 30 people. He has advised senior management, boards and investors on budgeting, the close, external audits and M&A processes (sell‑side and fundraising).",
+      "Since 2020 he has worked through SM6 on projects and interim finance leadership positions (including the roles listed below), giving companies in growth or transition what usually exists only inside large organizations: controlling rigor, business judgment and data automation in one person. He has reported to headquarters and partners abroad and works in Portuguese and English."
     ],
     "career_title": "Track record",
     "career": [
       {
-        "t": "SM6 Planejamento e Gestão",
+        "t": "SM6 Planning & Management",
         "d": "Founder · since 2020"
       },
       {
@@ -310,7 +310,7 @@
       },
       {
         "t": "Capital Markets Practical Program",
-        "d": "B3 — Brasil, Bolsa, Balcão · 2020⁠–⁠2021"
+        "d": "B3 (Brasil, Bolsa, Balcão) · 2020⁠–⁠2021"
       },
       {
         "t": "Bachelor’s Degree in Economics",
@@ -366,7 +366,7 @@
       },
       {
         "q": "How is confidentiality handled?",
-        "a": "We sign a confidentiality agreement before the diagnostic. Whenever possible, data stays in the client’s environment, and cases are only published anonymized. AI tools never receive personal, sensitive or client data."
+        "a": "We sign a confidentiality agreement before the diagnostic. Whenever possible, data stays in the client’s environment, and cases are only published anonymized. External AI tools never receive personal, sensitive or client data; when we use AI on an engagement, it runs in the client’s environment, with the client’s approval and within its governance policies."
       },
       {
         "q": "Does SM6 replace the accounting or finance team?",
@@ -378,7 +378,7 @@
       },
       {
         "q": "How is the work priced?",
-        "a": "Projects have scope and fees fixed in the proposal; interim and advisory work is billed monthly. The proposal comes after the diagnostic."
+        "a": "Projects have scope and fees fixed in the proposal; interim and advisory work is billed monthly. The proposal follows the diagnostic, which is included in the fee if you accept it and is free of charge if you don’t."
       }
     ]
   },
@@ -386,7 +386,7 @@
     "num": "08",
     "eyebrow": "Contact",
     "title": "Let’s talk about where your company stands.",
-    "intro": "Share the context in a few lines. We’ll reply with suggested times for a 30–60 minute call.",
+    "intro": "Share the context in a few lines. We’ll reply with times for a free 30–60 minute call. If we’re not the right fit, we’ll tell you on the call.",
     "email_label": "E-mail",
     "whatsapp_label": "WhatsApp",
     "whatsapp_text": "Hello, I would like to schedule a call with SM6.",
@@ -411,11 +411,14 @@
       "privacy": "Your message is delivered by e-mail through FormSubmit, a third-party service used only for this purpose. Your data is used solely to reply to you, in line with Brazil’s data protection law (LGPD).",
       "submit": "Send message",
       "subject": "New contact from SM6 website (EN)"
-    }
+    },
+    "btn_email": "Send an e-mail",
+    "btn_whatsapp": "Message on WhatsApp"
   },
   "footer": {
     "legal": "São Paulo · Brazil",
-    "cnpj_label": "Tax ID (CNPJ)"
+    "cnpj_label": "Tax ID (CNPJ)",
+    "legal_name_label": "Legal name"
   },
   "thanks": {
     "file": "thank-you.html",

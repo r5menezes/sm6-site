@@ -120,7 +120,7 @@ def svg_pipeline(L: dict) -> str:
         stroke = BRONZE if i == 3 else NAVY
         out.append(f'<rect x="{x}" y="{y}" width="116" height="78" fill="{NAVY if dark else "#FFFFFF"}" stroke="{stroke}" stroke-width="{1.5 if i == 3 else 1}"/>')
         out.append(f'<text x="{x + 58}" y="{y + 36}" font-weight="600" fill="{"#FFFFFF" if dark else NAVY}">{t(l1)}</text>')
-        out.append(f'<text x="{x + 58}" y="{y + 57}" font-size="12" fill="{ONNAVY if dark else SLATE}">{t(l2)}</text>')
+        out.append(f'<text x="{x + 58}" y="{y + 57}" class="sub" font-size="12" fill="{ONNAVY if dark else SLATE}">{t(l2)}</text>')
     arrows = [(118, 59, 139, 59), (260, 59, 281, 59), (342, 100, 342, 186), (282, 229, 261, 229), (140, 229, 119, 229)]
     arr = "".join(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}"/>' for x1, y1, x2, y2 in arrows)
     return f'''<svg viewBox="0 0 400 290" role="img" aria-label="{a(L["aria"])}">
@@ -336,7 +336,7 @@ def render_home(S, C, *, prefix, url, other_url, other_lang):
           </div>
           <figure class="case-fig">{PREVIEWS[c["preview"]](L)}<figcaption>{t(lab["illustrative"])} · {t(L["cap"])}</figcaption></figure>
         </article>''')
-    out.append(sec_open(K, "cases") + f'\n      <p class="intro">{t(K["intro"])}</p>\n      <div class="cases">{"".join(cases)}\n      </div>\n      <p class="note">{t(K["note"])}</p>' + sec_close)
+    out.append(sec_open(K, "cases") + f'\n      <p class="intro">{t(K["intro"])}</p>\n      <div class="cases">{"".join(cases)}\n      </div>\n      <p class="note">{t(K["note"])}</p>\n      <p class="cases-cta"><a class="btn btn-dark" href="#contato">{t(C["ui"]["cta"])} <span aria-hidden="true">→</span></a></p>' + sec_close)
 
     # 05 about
     A = C["about"]
@@ -389,17 +389,23 @@ def render_home(S, C, *, prefix, url, other_url, other_lang):
     K2 = C["contact"]
     Fm = K2["form"]
     topics = "".join(f'<option>{t(x)}</option>' for x in Fm["topics"])
+    form_on = S.get("form_active", True)
+    direct = "" if form_on else f'''
+          <div class="direct">
+            <a class="btn btn-dark" href="mailto:{a(S["email"])}">{t(K2["btn_email"])} <span aria-hidden="true">→</span></a>
+            <a class="btn btn-line" href="{a(wa)}" target="_blank" rel="noopener">{t(K2["btn_whatsapp"])}</a>
+          </div>'''
     out.append(sec_open(K2, "contato", " contact") + f'''
-      <div class="contact-grid">
+      <div class="contact-grid{"" if form_on else " no-form"}">
         <div>
           <p class="intro">{t(K2["intro"])}</p>
           <ul class="channels">
             <li><span class="k">{t(K2["email_label"])}</span><a href="mailto:{a(S["email"])}">{t(S["email"])}</a></li>
             <li><span class="k">{t(K2["whatsapp_label"])}</span><a href="{a(wa)}" target="_blank" rel="noopener">{t(S["phone_display"])}</a></li>
             <li><span class="k">{t(K2["location_label"])}</span><span>{t(K2["location"])}</span></li>
-          </ul>
+          </ul>{direct}
         </div>
-        <form class="form" action="{a(S["form_endpoint"])}" method="POST">
+        {"" if form_on else "<!-- formulário oculto (form_active: false)"}<form class="form" action="{a(S["form_endpoint"])}" method="POST">
           <input type="hidden" name="_subject" value="{a(Fm["subject"])}">
           <input type="hidden" name="_next" value="{S["site_url"]}/{"" if C["lang"] == "pt-BR" else "en/"}{C["thanks"]["file"]}">
           <input type="hidden" name="_template" value="table">
@@ -416,7 +422,7 @@ def render_home(S, C, *, prefix, url, other_url, other_lang):
           <div class="field"><label for="f-msg">{t(Fm["message"])}</label><textarea id="f-msg" name="mensagem" placeholder="{a(Fm["message_placeholder"])}" required></textarea></div>
           <p class="privacy">{t(Fm["privacy"])}</p>
           <button type="submit" class="btn btn-dark">{t(Fm["submit"])} <span aria-hidden="true">→</span></button>
-        </form>
+        </form>{"" if form_on else " -->"}
       </div>''' + sec_close)
 
     out.append("\n</main>")
@@ -439,7 +445,8 @@ def render_home(S, C, *, prefix, url, other_url, other_lang):
 
 def footer(S, C, company):
     F = C["footer"]
-    cnpj = f'<br>{t(F["cnpj_label"])} {t(S["cnpj"])}' if S.get("cnpj") else ""
+    legal = f'<br>{t(F["legal_name_label"])}: {t(S["legal_name"])}' if S.get("legal_name") else ""
+    cnpj = f'{legal}<br>{t(F["cnpj_label"])} {t(S["cnpj"])}' if S.get("cnpj") else legal
     return f'''
 <footer class="foot">
   <div class="wrap">
@@ -449,10 +456,10 @@ def footer(S, C, company):
 </footer>'''
 
 
-def render_simple(S, C, D, *, prefix, home_href, url, noindex=True):
+def render_simple(S, C, D, *, prefix, home_href, url, noindex=True, alt=None):
     company = S["company"] if C["lang"] == "pt-BR" else S["company_en"]
     hd = head(S, C, title=f'{D["title"]} · {S["wordmark"]}', description=D["text"], prefix=prefix, canonical=url,
-              alternates=[], noindex=noindex, og_image=f'{S["site_url"]}/assets/og-pt.png',
+              alternates=[], noindex=noindex, og_image=f'{S["site_url"]}/assets/og-{"pt" if C["lang"] == "pt-BR" else "en"}.png',
               og_title=D["title"], og_desc=D["text"])
     return f'''{hd}
 </head>
@@ -461,7 +468,7 @@ def render_simple(S, C, D, *, prefix, home_href, url, noindex=True):
     <a href="{home_href}" aria-label="{a(company)}">{brand(S, C)}</a>
     <h1>{t(D["h1"])}</h1>
     <p>{t(D["text"])}</p>
-    <a class="btn btn-dark" href="{home_href}">← {t(D["back"])}</a>
+    <a class="btn btn-dark" href="{home_href}">← {t(D["back"])}</a>{alt or ""}
   </main>
 </body>
 </html>
@@ -488,7 +495,7 @@ h1{{font-family:Newsreader;font-weight:500;font-size:58px;line-height:1.08;color
 h1 em{{color:{BRONZE_LT}}}
 .f{{font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:{BRONZE_LT};font-weight:600}}
 </style></head><body><div class="w"><div><div class="wm">{t(S["wordmark"])}</div><div class="sub">{t(C["subtitle"])}</div></div>
-<h1>{t(C["hero"]["h1"])}</h1><div class="f">FP&amp;A · {"Tesouraria · Dados" if code == "pt" else "Treasury · Data"} · M&amp;A — São Paulo</div></div></body></html>'''
+<h1>{t(C["hero"]["h1"])}</h1><div class="f">FP&amp;A · {"Tesouraria · Dados" if code == "pt" else "Treasury · Data"} · M&amp;A · São Paulo</div></div></body></html>'''
     tmp = ROOT / f".og-{code}.html"
     tmp.write_text(page, encoding="utf-8")
     target = SRC / f"og-{code}.png"
@@ -578,7 +585,8 @@ def main(argv):
         DIST / PT["thanks"]["file"]: render_simple(S, PT, PT["thanks"], prefix="", home_href="./", url=f"{base}/{PT['thanks']['file']}"),
         DIST / "en" / EN["thanks"]["file"]: render_simple(S, EN, EN["thanks"], prefix="../", home_href="./", url=f"{base}/en/{EN['thanks']['file']}"),
         # 404: GitHub Pages serve o mesmo arquivo para qualquer caminho, por isso usa links absolutos
-        DIST / "404.html": render_simple(S, PT, PT["notfound"], prefix=f"{base}/", home_href=f"{base}/", url=f"{base}/404.html"),
+        DIST / "404.html": render_simple(S, PT, PT["notfound"], prefix=f"{base}/", home_href=f"{base}/", url=f"{base}/404.html",
+                                       alt=f'\n    <p class="alt-lang" lang="en">{t(EN["notfound"]["h1"])} <a href="{base}/en/">{t(EN["notfound"]["back"])} →</a></p>'),
     }
     for p, content in pages.items():
         p.write_text(content, encoding="utf-8")

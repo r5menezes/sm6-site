@@ -37,7 +37,7 @@
     "lang_label": "EN",
     "lang_aria": "English version",
     "cta": "Agendar uma conversa",
-    "home_aria": "SM6 Planejamento e Gestão — início",
+    "home_aria": "SM6 Planejamento e Gestão, início",
     "top_aria": "Voltar ao topo"
   },
   "hero": {
@@ -50,7 +50,7 @@
     "summary": [
       {
         "k": "Para quem",
-        "v": "Empresas em crescimento, reestruturação ou transação — da operação enxuta ao grupo com várias unidades."
+        "v": "Empresas em crescimento, reestruturação ou transação, da operação enxuta ao grupo com várias unidades."
       },
       {
         "k": "O que entrega",
@@ -66,13 +66,14 @@
       }
     ],
     "_nota_posicionamento": "Posicionamento revisto: o site apresenta o executivo (projetos e interim) e mantém o 'nós' institucional; a SM6 é a empresa que ele pretende estruturar. Textos anteriores — descrição: \"Consultoria boutique de finanças corporativas: FP&A, tesouraria, automação de dados e suporte em M&A. Atendimento direto do fundador para CEOs, CFOs e conselhos.\" · subtítulo: \"Planejamento, caixa e dados para CEOs, CFOs e conselhos — do diagnóstico à execução, com a atenção direta de um executivo com mais de 15 anos em finanças corporativas.\"",
-    "_nota": "Headline escolhida pelo dono em 08/12/2026. Anteriores: 'Números confiáveis para as decisões que não podem esperar.' · (v2) 'Inteligência financeira e governança para decidir com clareza.'"
+    "_nota": "Headline escolhida pelo dono em 08/12/2026. Anteriores: 'Números confiáveis para as decisões que não podem esperar.' · (v2) 'Inteligência financeira e governança para decidir com clareza.'",
+    "_nota_resumo": "'Pessoalmente, do início ao fim' confirmado pelo dono em 08/12/2026."
   },
   "triggers": {
     "num": "01",
     "eyebrow": "Quando atuamos",
     "title": "Seis situações em que costumamos ser chamados.",
-    "intro": "Se alguma delas soa familiar, vale uma conversa.",
+    "intro": "Se alguma delas soa familiar, 30 a 60 minutos de conversa bastam para saber se podemos ajudar.",
     "front_label": "Frente",
     "items": [
       {
@@ -88,7 +89,7 @@
       {
         "title": "O fechamento atrasa e os KPIs chegam velhos.",
         "text": "Consolidação manual, retrabalho e números que chegam quando a decisão já passou.",
-        "front": "Automação & dados"
+        "front": "Automação financeira & dados"
       },
       {
         "title": "A margem não bate com o que a operação vê.",
@@ -98,12 +99,12 @@
       {
         "title": "Há uma venda, captação ou due diligence pela frente.",
         "text": "Compradores e investidores vão testar cada número. Melhor que estejam prontos antes.",
-        "front": "Transações (M&A)"
+        "front": "Suporte executivo & transações"
       },
       {
-        "title": "A cadeira de CFO está vazia — ou sobrecarregada.",
+        "title": "A posição de CFO ou de suporte à alta gestão está vazia ou sobrecarregada.",
         "text": "Transição, crescimento acelerado ou um projeto que não cabe na rotina da equipe.",
-        "front": "Interim management"
+        "front": "Suporte executivo & transações"
       }
     ]
   },
@@ -111,7 +112,7 @@
     "num": "02",
     "eyebrow": "Serviços",
     "title": "Quatro frentes, o mesmo rigor.",
-    "intro": "Cada projeto combina leitura de negócio com ferramentas de dados — Python, SQL e BI — para que a informação chegue rápida, reconciliada e auditável.",
+    "intro": "Cada projeto combina leitura de negócio com ferramentas de dados (Python, SQL e BI) para que a informação chegue rápida, reconciliada e auditável.",
     "cols": [
       "Frente",
       "O que fazemos",
@@ -173,7 +174,7 @@
       {
         "title": "Diagnóstico",
         "time": "3–6 semanas",
-        "text": "Análise de números, processos e sistemas. Você recebe um relatório com prioridades, impacto estimado e proposta de escopo. Se a proposta for aceita, o diagnóstico já está incluído no valor mensal do projeto."
+        "text": "Análise de números, processos e sistemas. Você recebe um relatório com prioridades, impacto estimado e proposta de escopo. Se a proposta for aceita, o diagnóstico já está incluído no valor do trabalho; se não for, não há cobrança."
       },
       {
         "title": "Execução",
@@ -255,24 +256,24 @@
       {
         "metric": "12 semanas",
         "metric_label": "de caixa visível durante a venda",
-        "title": "Liquidez e due diligence em processo de venda (sell-side)",
-        "context": "Companhia em processo de venda, sem visibilidade de caixa no curto prazo e com documentação dispersa.",
+        "title": "Liquidez e due diligence em processo de transação",
+        "context": "Operação em processo de transação, sem visibilidade de caixa no curto prazo e com documentação dispersa.",
         "action": "Fluxo de caixa rolante de 12 semanas, estruturação do data room e validação financeira junto a assessores e compradores.",
         "result": "Liquidez previsível semana a semana durante todo o processo e números da transação validados na due diligence.",
         "preview": "cash",
         "_nota": "Setor omitido de propósito (regra de confidencialidade)."
       },
       {
-        "metric": "−6%",
-        "metric_label": "nos custos operacionais anuais",
-        "title": "Área financeira estruturada do zero e fechamento de D+15 para D+5",
-        "context": "Operação sem área financeira formal, com fechamento manual e despesas sem controle centralizado.",
-        "action": "Estruturação da área financeira (orçamento, tesouraria e controle de despesas), automação de conciliações e do fechamento e renegociação de contratos com fornecedores.",
+        "metric": "D+5",
+        "metric_label": "de fechamento mensal (antes, D+15)",
+        "title": "Área financeira reorganizada e fechamento em D+5",
+        "context": "Operação sem processos financeiros formalizados, com fechamento manual e despesas sem controle centralizado.",
+        "action": "Reorganização da área financeira (orçamento, tesouraria e controle de despesas), automação de conciliações e do fechamento e renegociação de contratos com fornecedores.",
         "result": "Custos operacionais 6% menores em base anual e fechamento mensal reduzido de D+15 para D+5.",
         "preview": "bars"
       }
     ],
-    "note": "Dashboards e modelos completos são apresentados em reunião, sob acordo de confidencialidade."
+    "note": "Quer ver dashboards e modelos completos? Apresentamos em reunião, sob acordo de confidencialidade."
   },
   "about": {
     "num": "05",
@@ -280,8 +281,8 @@
     "title": "Atendimento direto de quem assina o trabalho.",
     "role": "Fundador",
     "bio": [
-      "Executivo de finanças com mais de 15 anos em FP&A, controladoria e tesouraria — de analista a gerente de planejamento estratégico, com liderança de equipes de até 30 pessoas. Assessorou alta gestão, conselhos e investidores em orçamento, fechamento, auditorias externas e processos de M&A (sell-side e captação).",
-      "Desde 2020, por meio da SM6, assume projetos e posições interinas de liderança financeira, levando a empresas em crescimento ou transição o que normalmente só existe em grandes estruturas: rigor de controladoria, visão de negócio e automação de dados no mesmo profissional. Tem experiência em reportes para matrizes e parceiros no exterior (Reino Unido e França) e atende em português e inglês."
+      "Executivo de finanças com mais de 15 anos em FP&A, controladoria e tesouraria. Foi de analista a gerente de planejamento estratégico e liderou equipes de até 30 pessoas. Assessorou alta gestão, conselhos e investidores em orçamento, fechamento, auditorias externas e processos de M&A (sell-side e captação).",
+      "Desde 2020, atua por meio da SM6 em projetos e posições interinas de liderança financeira (inclusive nas posições da trajetória abaixo), levando a empresas em crescimento ou transição o que normalmente só existe em grandes estruturas: rigor de controladoria, visão de negócio e automação de dados no mesmo profissional. Tem experiência em reportes para matrizes e parceiros no exterior e atende em português e inglês."
     ],
     "career_title": "Trajetória",
     "career": [
@@ -306,7 +307,7 @@
         "d": "De analista a gerente de planejamento estratégico · 2008⁠–⁠2019"
       }
     ],
-    "_nota_career": "Empresas citadas por decisão do dono; a SM6 aparece sem feitos próprios. Cargos e datas conforme o LinkedIn.",
+    "_nota_career": "Empresas citadas por decisão do dono; as posições de 2020 em diante foram exercidas por meio da SM6 (PJ). Cargos e datas conforme o LinkedIn.",
     "education_title": "Formação",
     "education": [
       {
@@ -315,7 +316,7 @@
       },
       {
         "t": "Vivência Prática em Mercado de Capitais",
-        "d": "B3 — Brasil, Bolsa, Balcão · 2020⁠–⁠2021"
+        "d": "B3 (Brasil, Bolsa, Balcão) · 2020⁠–⁠2021"
       },
       {
         "t": "Bacharelado em Ciências Econômicas",
@@ -374,7 +375,7 @@
       },
       {
         "q": "Como funciona a confidencialidade?",
-        "a": "Assinamos acordo de confidencialidade antes do diagnóstico. Sempre que possível, os dados permanecem no ambiente do cliente, e cases só são divulgados de forma anonimizada. Ferramentas de IA nunca recebem dados pessoais, sensíveis ou de clientes."
+        "a": "Assinamos acordo de confidencialidade antes do diagnóstico. Sempre que possível, os dados permanecem no ambiente do cliente, e cases só são divulgados de forma anonimizada. Ferramentas de IA externas nunca recebem dados pessoais, sensíveis ou de clientes; quando usamos IA num projeto, ela roda no ambiente do cliente, com a aprovação dele e dentro das suas políticas de governança."
       },
       {
         "q": "A SM6 substitui a contabilidade ou o time financeiro?",
@@ -386,7 +387,7 @@
       },
       {
         "q": "Como é a cobrança?",
-        "a": "Projetos têm escopo e valor fechados na proposta; atuações interinas e de advisory são mensais. A proposta é apresentada depois do diagnóstico."
+        "a": "Projetos têm escopo e valor fechados na proposta; atuações interinas e de advisory são mensais. A proposta vem depois do diagnóstico, que fica incluído no valor se ela for aceita e não é cobrado se for recusada."
       }
     ]
   },
@@ -394,7 +395,7 @@
     "num": "08",
     "eyebrow": "Contato",
     "title": "Vamos conversar sobre o momento da sua empresa.",
-    "intro": "Conte o contexto em poucas linhas. Respondemos com sugestões de horário para uma conversa de 30 a 60 minutos.",
+    "intro": "Conte o contexto em poucas linhas. Respondemos com horários para uma conversa de 30 a 60 minutos, sem custo. Se não formos a escolha certa, dizemos já nessa conversa.",
     "email_label": "E-mail",
     "whatsapp_label": "WhatsApp",
     "whatsapp_text": "Olá, gostaria de agendar uma conversa com a SM6.",
@@ -419,11 +420,14 @@
       "privacy": "Ao enviar, sua mensagem é entregue por e-mail por meio do FormSubmit (serviço de terceiros usado apenas para isso). Os dados servem exclusivamente para responder ao seu contato, conforme a LGPD.",
       "submit": "Enviar mensagem",
       "subject": "Novo contato via site SM6 (PT)"
-    }
+    },
+    "btn_email": "Escrever por e-mail",
+    "btn_whatsapp": "Chamar no WhatsApp"
   },
   "footer": {
     "legal": "São Paulo · Brasil",
-    "cnpj_label": "CNPJ"
+    "cnpj_label": "CNPJ",
+    "legal_name_label": "Razão social"
   },
   "thanks": {
     "file": "obrigado.html",

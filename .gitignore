@@ -10,3 +10,4 @@ _brand/
 .claude/
 AGENTS.md
 CLAUDE.md
+v3/.dist-*/
