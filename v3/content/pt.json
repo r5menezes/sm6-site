@@ -327,7 +327,8 @@
     "_nota_education": "Conforme o currículo; FAAP omitida por decisão de copy.",
     "linkedin_label": "Perfil no LinkedIn",
     "photo_alt": "Ricardo Menezes, fundador da SM6",
-    "_nota_role": "O currículo mostra a SM6 como atuação PJ. 'Fundador' é seguro; use 'Sócio-fundador' só se houver sócios."
+    "_nota_role": "O currículo mostra a SM6 como atuação PJ. 'Fundador' é seguro; use 'Sócio-fundador' só se houver sócios.",
+    "resume_label": "Currículo completo"
   },
   "ventures": {
     "num": "06",
@@ -518,5 +519,177 @@
       ],
       "cap": "Valores indexados (antes = 100)"
     }
+  },
+  "resume": {
+    "file": "curriculo.html",
+    "meta_title": "Currículo · Ricardo Menezes",
+    "meta_description": "Trajetória, competências e formação de Ricardo Menezes, fundador da SM6 Planejamento e Gestão.",
+    "back": "Voltar ao site",
+    "print": "Salvar PDF",
+    "print_aria": "Imprimir ou salvar o currículo em PDF",
+    "lang_label": "EN",
+    "lang_aria": "English version",
+    "headline": "Gestão financeira · FP&A · Business controlling · Tesouraria",
+    "location": "São Paulo, SP",
+    "profile_title": "Perfil",
+    "profile": [
+      "Executivo de finanças com mais de 15 anos em FP&A, business controlling, tesouraria e operações financeiras, apoiando CEOs, CFOs, conselhos e investidores em empresas de mídia, educação, serviços e tecnologia. Liderança de equipes de até 30 pessoas.",
+      "Atuação em budget, forecast, real vs. orçado, DRE, balanço, DFC, consolidação, controles internos, due diligence e M&A (sell-side e captação), com automação em Python, SQL, Power BI e VBA."
+    ],
+    "experience_title": "Experiência",
+    "jobs": [
+      {
+        "co": "SM6 Planejamento e Gestão",
+        "period": "desde 2020",
+        "role": "Fundador",
+        "bullets": [
+          "Projetos e posições interinas de liderança financeira em empresas em crescimento ou transição. As posições listadas de 2020 em diante foram exercidas por meio da SM6."
+        ]
+      },
+      {
+        "co": "GarantiaBR",
+        "period": "ago 2025 – jun 2026",
+        "role": "Especialista em Planejamento e Análise Financeira · remoto",
+        "bullets": [
+          "Otimização do fluxo de caixa e das conciliações multibancos (AP/AR), antecipando desvios de liquidez e recomendando ajustes de capital de giro.",
+          "Supervisão da contabilidade externa (Balanço, DRE e DFC) e estruturação de projeções de longo prazo e de pacotes de KPIs para captação de recursos e investidores.",
+          "Automação de rotinas contábeis para alimentar o BI com menos trabalho manual."
+        ]
+      },
+      {
+        "co": "Saint Paul Escola de Negócios",
+        "period": "abr 2024 – jul 2025",
+        "role": "Gerente de Tesouraria · presencial",
+        "bullets": [
+          "Gestão da operação diária de tesouraria, liquidez, pagamentos e recebimentos, com mais previsibilidade de caixa.",
+          "Liderança de equipe de 6 colaboradores e estruturação de processos da área financeira."
+        ]
+      },
+      {
+        "co": "ELLE Brasil",
+        "period": "nov 2020 – mar 2024",
+        "role": "Gerente Financeiro e Administrativo · híbrido",
+        "bullets": [
+          "Estruturação, do zero, das áreas Financeira e Administrativa (orçamento, tesouraria e controle de despesas).",
+          "Condução do fechamento contábil junto à contabilidade externa (Balanço, DRE e DFC) e consistência dos reportes internacionais ao licenciante no exterior.",
+          "Automação de conciliações e do fechamento mensal."
+        ]
+      },
+      {
+        "co": "Editora Globo",
+        "period": "mar 2008 – dez 2019",
+        "role": "De analista a gerente · FP&A e finanças corporativas, em operação compartilhada com a Condé Nast Brasil",
+        "roles": [
+          {
+            "name": "Gerente de Planejamento Estratégico",
+            "period": "jul 2018 – dez 2019 · Rio de Janeiro",
+            "bullets": [
+              "Assessoria à Alta Gestão e ao Conselho em budget, forecast, real vs. orçado, DRE gerencial e revisões de curto e longo prazo.",
+              "Coordenação de fechamento, consolidação, controles internos e auditorias externas (Big Four), com gestão de tesouraria, crédito e cobrança, AP/AR, folha e financiamento de importações.",
+              "Mapeamento de processos para transformação digital e reestruturação organizacional, com automação de relatórios executivos em VBA, SQL e BI.",
+              "Liderança de equipes de até 30 pessoas."
+            ]
+          },
+          {
+            "name": "Gerente Financeiro",
+            "period": "mai 2016 – jun 2018 · São Paulo",
+            "bullets": [
+              "Integridade das informações entre as áreas Comercial e Financeira, apoiando as decisões do Grupo conforme o planejamento estratégico.",
+              "Gestão do orçamento anual, do realizado vs. orçado e do forecast do P&L, com previsão do fluxo de caixa.",
+              "Redesenho de processos comerciais, alinhamento global de metas e gestão de tesouraria, contabilidade, fiscal e controladoria."
+            ]
+          },
+          {
+            "name": "Coordenador de Análises e Planejamento Financeiro",
+            "period": "out 2014 – abr 2016 · São Paulo",
+            "bullets": [
+              "Implantação e acompanhamento de KPIs de performance financeira, com reporte à Diretoria, e acompanhamento do fechamento mensal e gerencial por negócio."
+            ]
+          },
+          {
+            "name": "Analista de Análises e Planejamento Financeiro",
+            "period": "mar 2008 – set 2014 · São Paulo",
+            "bullets": [
+              "Análises de planejamento financeiro e de custos de produção."
+            ]
+          }
+        ]
+      }
+    ],
+    "skills_title": "Competências",
+    "skills": [
+      {
+        "label": "Core financeiro",
+        "tags": [
+          "FP&A",
+          "Budget e forecast",
+          "Real vs. orçado",
+          "DRE / P&L",
+          "Fluxo de caixa",
+          "Capital de giro",
+          "Tesouraria",
+          "Business controlling",
+          "Fechamento e consolidação",
+          "Controles internos",
+          "KPIs",
+          "Planejamento estratégico",
+          "Due diligence e M&A (sell-side)",
+          "IFRS",
+          "Gestão de equipes"
+        ]
+      },
+      {
+        "label": "Dados e tecnologia",
+        "tags": [
+          "Power BI",
+          "Tableau",
+          "Excel avançado",
+          "VBA",
+          "SQL",
+          "Python (ETL)",
+          "ERPs",
+          "IA aplicada"
+        ]
+      },
+      {
+        "label": "Sistemas",
+        "tags": [
+          "SAP",
+          "TOTVS",
+          "Oracle",
+          "MySQL"
+        ]
+      }
+    ],
+    "education_title": "Formação",
+    "education": [
+      {
+        "t": "MBA Executivo em Finanças",
+        "s": "Saint Paul Escola de Negócios",
+        "y": "2024⁠–⁠2025"
+      },
+      {
+        "t": "Vivência Prática em Mercado de Capitais",
+        "s": "B3 (Brasil, Bolsa, Balcão)",
+        "y": "2020⁠–⁠2021"
+      },
+      {
+        "t": "Bacharelado em Ciências Econômicas",
+        "s": "Universidade Nove de Julho (UNINOVE)",
+        "y": "2006⁠–⁠2011"
+      }
+    ],
+    "languages_title": "Idiomas",
+    "languages": [
+      {
+        "t": "Português",
+        "y": "Nativo"
+      },
+      {
+        "t": "Inglês",
+        "y": "Intermediário (compreensão auditiva e escrita; conversação básica)"
+      }
+    ],
+    "_nota_resume": "Página gerada a partir do currículo de dez/2026 (Ricardo_Menezes_CV_Studio_202612_v2). Por regra de repositório público, ficaram de fora todos os números e detalhes que ligariam os cases anonimizados a um empregador (R$ 6 mi de EBITDA/CPV, ETL em Python/Parquet, caixa de 12 semanas e due diligence, 6% de custos e fechamento mais curto, royalties, porte das unidades). Também ficaram de fora 'em recolocação', o período de recolocação e o telefone/e-mail antigos. Se quiser reincluir algum, avalie o vínculo com os cases antes."
   }
 }
