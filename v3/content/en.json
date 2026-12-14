@@ -319,7 +319,8 @@
       }
     ],
     "linkedin_label": "LinkedIn profile",
-    "photo_alt": "Ricardo Menezes, founder of SM6"
+    "photo_alt": "Ricardo Menezes, founder of SM6",
+    "resume_label": "Full résumé"
   },
   "ventures": {
     "num": "06",
@@ -510,5 +511,176 @@
       ],
       "cap": "Indexed values (before = 100)"
     }
+  },
+  "resume": {
+    "file": "resume.html",
+    "meta_title": "Résumé · Ricardo Menezes",
+    "meta_description": "Track record, skills and education of Ricardo Menezes, founder of SM6 Planning & Management.",
+    "back": "Back to the site",
+    "print": "Save as PDF",
+    "print_aria": "Print or save the résumé as PDF",
+    "lang_label": "PT",
+    "lang_aria": "Versão em português",
+    "headline": "Financial management · FP&A · Business controlling · Treasury",
+    "location": "São Paulo, Brazil",
+    "profile_title": "Profile",
+    "profile": [
+      "Finance executive with 15+ years in FP&A, business controlling, treasury and financial operations, supporting CEOs, CFOs, boards and investors at media, education, services and technology companies. Has led teams of up to 30 people.",
+      "Experience in budgeting, forecasting, actuals vs. budget, P&L, balance sheet, cash flow, consolidation, internal controls, due diligence and M&A (sell‑side and fundraising), with automation in Python, SQL, Power BI and VBA."
+    ],
+    "experience_title": "Experience",
+    "jobs": [
+      {
+        "co": "SM6 Planning & Management",
+        "period": "since 2020",
+        "role": "Founder",
+        "bullets": [
+          "Projects and interim finance leadership positions at companies in growth or transition. The roles listed from 2020 onward were held through SM6."
+        ]
+      },
+      {
+        "co": "GarantiaBR",
+        "period": "Aug 2025 – Jun 2026",
+        "role": "Financial Planning & Analysis Specialist · remote",
+        "bullets": [
+          "Cash flow and multi-bank reconciliation (AP/AR) optimization, flagging liquidity deviations early and recommending working capital adjustments.",
+          "Oversight of outsourced accounting (balance sheet, P&L and cash flow) and design of long-term projections and KPI packages for fundraising and investors.",
+          "Automation of accounting routines to feed BI with less manual work."
+        ]
+      },
+      {
+        "co": "Saint Paul Escola de Negócios",
+        "period": "Apr 2024 – Jul 2025",
+        "role": "Treasury Manager · on site",
+        "bullets": [
+          "Day-to-day treasury, liquidity, payments and collections, with better cash predictability.",
+          "Led a team of 6 and structured the finance function’s processes."
+        ]
+      },
+      {
+        "co": "ELLE Brasil",
+        "period": "Nov 2020 – Mar 2024",
+        "role": "Finance & Administration Manager · hybrid",
+        "bullets": [
+          "Built the Finance and Administration functions from scratch (budgeting, treasury and expense control).",
+          "Led the accounting close with the outsourced accountants (balance sheet, P&L and cash flow) and kept international reporting to the overseas licensor consistent.",
+          "Automated reconciliations and the monthly close."
+        ]
+      },
+      {
+        "co": "Editora Globo",
+        "period": "Mar 2008 – Dec 2019",
+        "role": "From analyst to manager · FP&A and corporate finance, in a shared operation with Condé Nast Brasil",
+        "roles": [
+          {
+            "name": "Strategic Planning Manager",
+            "period": "Jul 2018 – Dec 2019 · Rio de Janeiro",
+            "bullets": [
+              "Advised senior management and the board on budget, forecast, actuals vs. budget, management P&L and short- and long-term reviews.",
+              "Coordinated the close, consolidation, internal controls and external audits (Big Four), with oversight of treasury, credit and collections, AP/AR, payroll and import financing.",
+              "Process mapping for digital transformation and organizational restructuring, with executive reporting automated in VBA, SQL and BI.",
+              "Led teams of up to 30 people."
+            ]
+          },
+          {
+            "name": "Finance Manager",
+            "period": "May 2016 – Jun 2018 · São Paulo",
+            "bullets": [
+              "Kept information consistent between the Sales and Finance teams, supporting group decisions in line with the strategic plan.",
+              "Managed the annual budget, actuals vs. budget and the P&L forecast, with cash flow projections.",
+              "Redesigned commercial processes, aligned global targets and oversaw treasury, accounting, tax and controllership."
+            ]
+          },
+          {
+            "name": "Financial Analysis & Planning Coordinator",
+            "period": "Oct 2014 – Apr 2016 · São Paulo",
+            "bullets": [
+              "Implemented and tracked financial performance KPIs, reporting to the executive board, and followed the monthly and management close by business line."
+            ]
+          },
+          {
+            "name": "Financial Analysis & Planning Analyst",
+            "period": "Mar 2008 – Sep 2014 · São Paulo",
+            "bullets": [
+              "Financial planning and production cost analysis."
+            ]
+          }
+        ]
+      }
+    ],
+    "skills_title": "Skills",
+    "skills": [
+      {
+        "label": "Core finance",
+        "tags": [
+          "FP&A",
+          "Budget & forecast",
+          "Actuals vs. budget",
+          "P&L",
+          "Cash flow",
+          "Working capital",
+          "Treasury",
+          "Business controlling",
+          "Close & consolidation",
+          "Internal controls",
+          "KPIs",
+          "Strategic planning",
+          "Due diligence & M&A (sell‑side)",
+          "IFRS",
+          "Team leadership"
+        ]
+      },
+      {
+        "label": "Data & technology",
+        "tags": [
+          "Power BI",
+          "Tableau",
+          "Advanced Excel",
+          "VBA",
+          "SQL",
+          "Python (ETL)",
+          "ERPs",
+          "Applied AI"
+        ]
+      },
+      {
+        "label": "Systems",
+        "tags": [
+          "SAP",
+          "TOTVS",
+          "Oracle",
+          "MySQL"
+        ]
+      }
+    ],
+    "education_title": "Education",
+    "education": [
+      {
+        "t": "Executive MBA in Finance",
+        "s": "Saint Paul Escola de Negócios",
+        "y": "2024⁠–⁠2025"
+      },
+      {
+        "t": "Capital Markets Practical Program",
+        "s": "B3 (Brasil, Bolsa, Balcão)",
+        "y": "2020⁠–⁠2021"
+      },
+      {
+        "t": "Bachelor’s Degree in Economics",
+        "s": "Universidade Nove de Julho (UNINOVE)",
+        "y": "2006⁠–⁠2011"
+      }
+    ],
+    "languages_title": "Languages",
+    "languages": [
+      {
+        "t": "Portuguese",
+        "y": "Native"
+      },
+      {
+        "t": "English",
+        "y": "Intermediate (listening and writing; basic conversation)"
+      }
+    ]
   }
 }

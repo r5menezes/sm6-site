@@ -381,8 +381,10 @@ def render_home(S, C, *, prefix, url, other_url, other_lang):
     A = C["about"]
     photo = (f'<img src="{prefix}assets/{a(S["founder_photo"])}" alt="{a(A["photo_alt"])}" width="320" height="320">'
              if S.get("founder_photo") else f'<span class="initials" aria-hidden="true">{t(S["founder_initials"])}</span>')
-    linkedin = (f'<p><a class="link" href="{a(S["linkedin"])}" target="_blank" rel="noopener">{t(A["linkedin_label"])} ↗</a></p>'
-                if S.get("linkedin") else "")
+    links = [f'<a class="link" href="{C["resume"]["file"]}">{t(A["resume_label"])} →</a>']
+    if S.get("linkedin"):
+        links.append(f'<a class="link" href="{a(S["linkedin"])}" target="_blank" rel="noopener">{t(A["linkedin_label"])} ↗</a>')
+    linkedin = f'<p class="person-links">{"".join(links)}</p>'
     def lst(items):
         rows = []
         for x in items:
@@ -503,6 +505,86 @@ def render_home(S, C, *, prefix, url, other_url, other_lang):
 </html>
 ''')
     return "\n".join(out)
+
+
+def render_resume(S, C, *, prefix, url, home_href, other_url):
+    R = C["resume"]
+    company = S["company"] if C["lang"] == "pt-BR" else S["company_en"]
+    og = f'{S["site_url"]}/assets/og-{"pt" if C["lang"] == "pt-BR" else "en"}.png'
+    hd = head(S, C, title=R["meta_title"], description=R["meta_description"], prefix=prefix, canonical=url,
+              alternates=[], noindex=S["preview"], og_image=og, og_title=R["meta_title"], og_desc=R["meta_description"])
+    # O currículo é uma peça clara e imprimível, independente da preferência de tema
+    # escolhida para o restante do site.
+    hd = hd.replace('<meta name="color-scheme" content="light dark">',
+                    '<meta name="color-scheme" content="light">')
+    hd = hd.replace('  <script>try{var m=localStorage.getItem("sm6-theme");if(m==="dark"||m==="light")document.documentElement.setAttribute("data-theme",m);}catch(e){}</script>\n', '')
+
+    def bullets(items):
+        return '<ul class="rs-bullets">' + "".join(f"<li>{t(b)}</li>" for b in items) + "</ul>"
+
+    jobs = []
+    for j in R["jobs"]:
+        body = bullets(j["bullets"]) if j.get("bullets") else ""
+        for r in j.get("roles", []):
+            body += (f'<div class="rs-sub"><span class="rs-sub-name">{t(r["name"])}</span>'
+                     f'<span class="rs-sub-period">{t(r["period"])}</span></div>{bullets(r["bullets"])}')
+        jobs.append(f'''
+        <div class="rs-job">
+          <div class="rs-job-head"><h3>{t(j["co"])}</h3><span class="rs-period">{t(j["period"])}</span></div>
+          <p class="rs-role">{t(j["role"])}</p>{body}
+        </div>''')
+    skills = "".join(
+        f'<div class="rs-group"><p class="rs-label">{t(g["label"])}</p><div class="rs-tags">'
+        + "".join(f'<span class="rs-tag">{t(x)}</span>' for x in g["tags"]) + "</div></div>" for g in R["skills"])
+    edu = "".join(f'<div class="rs-edu"><p class="rs-edu-t">{t(e["t"])}</p><p class="rs-edu-s">{t(e["s"])}</p><p class="rs-edu-y">{t(e["y"])}</p></div>'
+                  for e in R["education"])
+    langs = "".join(f'<div class="rs-edu"><p class="rs-edu-t">{t(e["t"])}</p><p class="rs-edu-y">{t(e["y"])}</p></div>'
+                    for e in R["languages"])
+    profile = "".join(f'<p class="rs-summary">{t(x)}</p>' for x in R["profile"])
+    icon = ('<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" '
+            'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V4h10v5"/>'
+            '<rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 14h10v6H7z"/></svg>')
+    return f'''{hd}
+  <script>document.documentElement.setAttribute("data-theme","light");</script>
+</head>
+<body class="resume-page">
+<header class="rs-bar">
+  <div class="rs-bar-in">
+    <a class="rs-back" href="{home_href}"><span aria-hidden="true">←</span> {t(R["back"])}</a>
+    <div class="rs-actions">
+      <a class="rs-lang" href="{other_url}" hreflang="{"en" if C["lang"] == "pt-BR" else "pt-BR"}" aria-label="{a(R["lang_aria"])}">{t(R["lang_label"])}</a>
+      <button type="button" class="rs-print" id="rs-print" aria-label="{a(R["print_aria"])}">{icon}<span>{t(R["print"])}</span></button>
+    </div>
+  </div>
+</header>
+<main class="rs-sheet">
+  <header class="rs-head">
+    <h1>{t(S["founder_name"])}</h1>
+    <p class="rs-headline">{t(R["headline"])}</p>
+    <p class="rs-contacts">
+      <span>{t(R["location"])}</span>
+      <a href="tel:{a(S["phone_e164"])}">{t(S["phone_display"])}</a>
+      <a href="mailto:{a(S["email"])}">{t(S["email"])}</a>
+      <a href="{a(S["linkedin"])}" target="_blank" rel="noopener">linkedin.com/in/r5menezes</a>
+    </p>
+  </header>
+  <div class="rs-grid">
+    <div class="rs-main">
+      <section class="rs-sec"><h2>{t(R["profile_title"])}</h2>{profile}</section>
+      <section class="rs-sec"><h2>{t(R["experience_title"])}</h2>{"".join(jobs)}
+      </section>
+    </div>
+    <aside class="rs-side">
+      <section class="rs-sec"><h2>{t(R["skills_title"])}</h2>{skills}</section>
+      <section class="rs-sec"><h2>{t(R["education_title"])}</h2>{edu}</section>
+      <section class="rs-sec"><h2>{t(R["languages_title"])}</h2>{langs}</section>
+    </aside>
+  </div>
+</main>
+<script>document.getElementById("rs-print").addEventListener("click",function(){{window.print();}});</script>
+</body>
+</html>
+'''
 
 
 def footer(S, C, company):
@@ -644,6 +726,10 @@ def main(argv):
     pages = {
         DIST / "index.html": render_home(S, PT, prefix="", url=f"{base}/", other_url=f"{base}/en/", other_lang="en/"),
         DIST / "en" / "index.html": render_home(S, EN, prefix="../", url=f"{base}/en/", other_url=f"{base}/", other_lang="../"),
+        DIST / PT["resume"]["file"]: render_resume(S, PT, prefix="", url=f"{base}/{PT['resume']['file']}", home_href="./",
+                                                   other_url=f"en/{EN['resume']['file']}"),
+        DIST / "en" / EN["resume"]["file"]: render_resume(S, EN, prefix="../", url=f"{base}/en/{EN['resume']['file']}", home_href="./",
+                                                          other_url=f"../{PT['resume']['file']}"),
         DIST / PT["thanks"]["file"]: render_simple(S, PT, PT["thanks"], prefix="", home_href="./", url=f"{base}/{PT['thanks']['file']}"),
         DIST / "en" / EN["thanks"]["file"]: render_simple(S, EN, EN["thanks"], prefix="../", home_href="./", url=f"{base}/en/{EN['thanks']['file']}"),
         # 404: GitHub Pages serve o mesmo arquivo para qualquer caminho, por isso usa links absolutos
